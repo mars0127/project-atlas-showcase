@@ -6,7 +6,7 @@ Atlas brings an athlete's background, goals, schedule, equipment and recorded tr
 
 [Explore the full user journey](USER_JOURNEY.md) · [The story and vision](VISION.md) · [How it is built](DEVELOPMENT.md) · [Screenshot guide](SCREENSHOTS.md)
 
-[![Atlas homepage introducing off-ice training around an athlete's hockey schedule](screenshots/home.jpg)](USER_JOURNEY.md)
+[![Today on a phone and desktop](walkthrough/Light/v10-active.webp)](USER_JOURNEY.md)
 
 Atlas is a working local prototype under active development. This showcase uses fictional profiles and demonstration states. Training policies are experimental and still require qualified review before real-athlete use.
 
@@ -16,7 +16,17 @@ I started Atlas after competing in hockey at the AAA and Junior A levels. Traini
 
 During shoulder rehabilitation, I became more aware of how individual limitations and small improvements shape a larger goal. I wanted that same attention to detail in everyday training, but personalized coaching was expensive and the apps I tried did not reflect enough of my circumstances. Atlas began as an attempt to close that gap. [Read the project story](VISION.md)
 
-## One connected training journey
+## Current direction
+
+The approved screens in the walkthrough pair phone and desktop views. They use fictional examples. Some frames illustrate intended interactions or future services. The connected frontend currently uses example workouts and browser-local saves. Account access, cloud sync and AI-assisted planning are future work.
+
+The proposed planner would build a roadmap and Week 1 together. Each subsequent week would use the latest check-in, available equipment and saved training history. Atlas would validate proposals and ask the user to review them before saving. Earlier accepted weeks would remain intact.
+
+[Browse all ten chapters](USER_JOURNEY.md)
+
+## Earlier rules-based prototype
+
+The screens and sign-in workflow below document the separate, earlier application.
 
 ```mermaid
 flowchart LR
@@ -68,7 +78,7 @@ The weekly check-in lets the athlete report their current response and update th
 
 [![Atlas weekly check-in with response and usual-week controls](screenshots/weekly-check-in.jpg)](screenshots/weekly-check-in.jpg)
 
-The [full walkthrough](USER_JOURNEY.md) covers location setup, program review, warm-ups, timed holds, session closure, mobile use and weekly adjustments.
+The [earlier walkthrough](EARLIER_JOURNEY.md) covers location setup, program review, warm-ups, timed holds, session closure, mobile use and weekly adjustments.
 
 ## Hockey first. A wider purpose.
 

@@ -1,5 +1,7 @@
 # How Atlas is being built
 
+This page documents the earlier rules-based application. See the [approved frontend and proposed planning direction](USER_JOURNEY.md) for the new design.
+
 [Project overview](README.md) · [User journey](USER_JOURNEY.md) · [Story and vision](VISION.md)
 
 Atlas is a full-stack local prototype. The public showcase explains its product behavior and development approach. Application source, private test infrastructure and account material are maintained separately.

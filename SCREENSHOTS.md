@@ -1,5 +1,7 @@
 # Screenshot guide
 
+This page documents the earlier rules-based application. See the [approved frontend and proposed planning direction](USER_JOURNEY.md) for the new design.
+
 [Project overview](README.md) · [Full user journey](USER_JOURNEY.md)
 
 The refreshed gallery was prepared on November 29, 2026. It combines captures of the running local application with examples rendered from current application components. Every account, profile, workout and performance value shown is fictional. Different images show different demonstration states, rather than one person's continuous training history.

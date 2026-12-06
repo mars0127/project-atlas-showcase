@@ -1,158 +1,90 @@
 # The Atlas user journey
 
-[Project overview](README.md) · [Story and vision](VISION.md) · [Development](DEVELOPMENT.md)
+[Project overview](README.md) · [Screenshot guide](SCREENSHOTS.md) · [Story and vision](VISION.md) · [Development](DEVELOPMENT.md)
 
-Atlas connects setup, planning, execution and review so that information entered at one stage has a purpose in the next. The screens below show the current local prototype and illustrative states made with its current components. All profiles and training records shown are fictional. Component examples demonstrate the interface with inert saving actions. [Image provenance](SCREENSHOTS.md)
+This gallery follows the running December 2026 frontend preview. The desktop and phone examples use fictional profiles and sample data. Individual screenshots can show different sample programs or weeks.
 
-## Discover the product
+## 1. Set up an athlete profile
 
-The homepage introduces off-ice hockey training, then lets visitors explore a sample week, workout interaction, calendar, history and body map. Visitors can understand the training loop before receiving account access.
+A fictional pilot sign-in opens setup. Choose Athlete and Hockey, or explore the General fitness pathway. Add training background, then confirm access, equipment, and usable space for each venue. The setup keeps the equipment at each place separate.
 
-[![Atlas homepage with product navigation and training photography](screenshots/home.jpg)](screenshots/home.jpg)
+<p align="center">
+  <a href="screenshots/current/locations-desktop.webp"><img src="screenshots/current/locations-desktop.webp" width="590" alt="Desktop location editor with training days, equipment categories, and venue access"></a>
+  <a href="screenshots/current/training-path-phone.webp"><img src="screenshots/current/training-path-phone.webp" width="205" alt="Phone training-path choice with Athlete selected and Hockey shown"></a>
+</p>
 
-The public sample uses demonstration data. It is an introduction to the experience, rather than a personalized prescription for the visitor.
+## 2. Set priorities and review Week 1
 
-## Get account access
+Choose preferred days and rank the goals that matter. Goals can tie. Select a program length. The week preview lets you open workout sections and read the proposed targets before saving a sample week.
 
-The current pilot uses invitations and a provided email and password. Account identity is separate from training answers. Signing in opens the athlete's saved workspace without asking them to recreate their goals or profile.
+<p align="center">
+  <a href="screenshots/current/week-preview-desktop.webp"><img src="screenshots/current/week-preview-desktop.webp" width="590" alt="Desktop first-week proposal with sessions and main-work targets"></a>
+  <a href="screenshots/current/goal-ranking-phone.webp"><img src="screenshots/current/goal-ranking-phone.webp" width="205" alt="Phone goal ranking with two priorities tied at the first rank"></a>
+</p>
 
-[![Invited-user email and password sign-in](screenshots/sign-in.jpg)](screenshots/sign-in.jpg)
+## 3. Open Today, Plan, and Roadmap
 
-Public self-registration is outside the current pilot. Guided training setup begins once an invited user has access.
+Today presents the selected session with Start, Resume, or Results where appropriate. The body map shows which groups the planned main work targets. Plan gives each session separate Preview and Start actions. Roadmap shows completed, current, and upcoming weeks in sequence.
 
-## Establish the athlete's starting context
+<p align="center">
+  <a href="screenshots/current/plan-desktop.webp"><img src="screenshots/current/plan-desktop.webp" width="590" alt="Desktop Plan view with workout sections and separate Preview and Start controls"></a>
+  <a href="screenshots/current/roadmap-phone.webp"><img src="screenshots/current/roadmap-phone.webp" width="205" alt="Phone roadmap with completed, current, and upcoming weeks"></a>
+</p>
 
-### About you
+## 4. Start or resume a workout
 
-Training experience, recent training, instruction and the current pilot's eligibility questions establish the starting context. Familiarity with exercise and current training consistency are distinct pieces of information. The interface also offers optional presentation preferences.
+Read the full workout or start with the optional readiness check. You can work through the exercises, leave, and resume. The preview keeps one active workout in its browser state. Opening another session still gives you a path back to the workout you started.
 
-[![The first profile-setup step with training-background fields](screenshots/setup-about.jpg)](screenshots/setup-about.jpg)
+<p align="center">
+  <a href="screenshots/current/workout-preview-desktop.webp"><img src="screenshots/current/workout-preview-desktop.webp" width="590" alt="Desktop full workout preview with warm-up, support and main-work sections"></a>
+  <a href="screenshots/current/resume-phone.webp"><img src="screenshots/current/resume-phone.webp" width="205" alt="Phone Today screen with a Resume prompt for an active workout"></a>
+</p>
 
-### Your usual week
+### Sets, timers, and supersets
 
-Availability sits alongside season context, practices or skates, games and team strength work. This helps Atlas account for training outside the application when it considers the off-ice week. A stated zero and an unanswered field remain different facts.
+Strength cards capture reps and weight. Timed exercises have a timer and confirmation step. A prescribed rest timer can be expanded, paused, and resumed. A superset lets you switch between the two exercise cards within one round.
 
-[![Usual-week profile with season, weekly commitments and available days](screenshots/profile-week.jpg)](screenshots/profile-week.jpg)
+<p align="center">
+  <a href="screenshots/current/rest-desktop.webp"><img src="screenshots/current/rest-desktop.webp" width="590" alt="Desktop expanded paused rest timer within the workout card"></a>
+  <a href="screenshots/current/superset-phone.webp"><img src="screenshots/current/superset-phone.webp" width="205" alt="Phone superset card with a switch to the paired side plank"></a>
+</p>
 
-### Where you train
+## 5. Review the workout and see results
 
-Each location has its own environment, equipment, space and access days. A gym, home and outdoor field can offer different capabilities. A session should use what is available at its assigned location.
+Review what was recorded, make corrections where needed, and explicitly finish. The results retain the recorded work and show incomplete work as such. A set with no entry supplies no measured result.
 
-[![Profile locations with a fictional gym and location controls](screenshots/profile-locations.jpg)](screenshots/profile-locations.jpg)
+<p align="center">
+  <a href="screenshots/current/workout-results-desktop.webp"><img src="screenshots/current/workout-results-desktop.webp" width="590" alt="Desktop workout results with incomplete status and recorded squat sets"></a>
+  <a href="screenshots/current/workout-review-phone.webp"><img src="screenshots/current/workout-review-phone.webp" width="205" alt="Phone workout review with recorded progress, edit access, and Finish workout"></a>
+</p>
 
-Equipment and space are specific inputs. For example, a trap bar and plates are independent selections, and the planner must not silently combine equipment from different venues. Availability at the venue also needs to overlap the athlete's possible training days.
+## 6. Review Progress
 
-[![A gym's equipment and access-day configuration](screenshots/location-equipment.jpg)](screenshots/location-equipment.jpg)
+Select a date in Calendar to find a saved workout. In Records, browse primary-muscle rankings or select a region on the body map. Open an exercise to compare historical sets, tap a chart point to inspect a workout, and swipe to the next movement. The recordings use seeded fictional history to show those comparisons.
 
-Profile navigation connects the three sections. During an active program, plan-dependent answers remain tied to that program. Weekly changes belong in the weekly review, while supported presentation preferences can be edited separately.
+<p align="center">
+  <a href="screenshots/current/progress-chart-desktop.webp"><img src="screenshots/current/progress-chart-desktop.webp" width="590" alt="Desktop Progress view with Quads selected and a squat trend chart"></a>
+  <a href="screenshots/current/progress-calendar-phone.webp"><img src="screenshots/current/progress-calendar-phone.webp" width="205" alt="Phone calendar highlighting a date with a saved fictional workout"></a>
+</p>
 
-## Choose the focus of a program
+[Desktop Progress recording](recordings/progress-desktop.mp4) · [Phone Progress recording](recordings/progress-phone.mp4) · [All Progress screenshots](SCREENSHOTS.md#progress)
 
-Program setup presents six priorities.
+## 7. Check in and prepare the next week
 
-| Priority | Intended emphasis |
-| --- | --- |
-| Strength | Building force-producing capacity through strength work |
-| Power | Explosive movement |
-| Speed | Acceleration and speed work |
-| Conditioning | Physical work capacity |
-| Muscle development | Muscle-building work |
-| All-round development | A balance of strength, athletic work and conditioning |
+After the sample sessions close, rate the week's difficulty and review the next week's setup. Keep the usual schedule or make temporary edits to preferred days and venue access. Preview the next week before saving it. The same walkthrough can continue through a subsequent sample program.
 
-The athlete chooses one to four training weeks and, where compatible, a secondary focus. The planner checks the selected goal against the supported profile, available schedule and location capabilities before a proposal can be accepted.
+<p align="center">
+  <a href="screenshots/current/check-in-desktop.webp"><img src="screenshots/current/check-in-desktop.webp" width="590" alt="Desktop weekly check-in showing workout difficulty and next-week preference"></a>
+  <a href="screenshots/current/next-week-setup-phone.webp"><img src="screenshots/current/next-week-setup-phone.webp" width="205" alt="Phone next-week setup with temporary schedule and equipment changes"></a>
+</p>
 
-[![Main goal cards and one-to-four-week program selection](screenshots/program-goals.jpg)](screenshots/program-goals.jpg)
+## 8. Revisit Profile
 
-## Review and accept the proposal
+Profile separates display preferences and training setup. The preview shows the current plan’s inputs with a lock, so you can read what the active program is based on. A weekly setup edit applies to that week.
 
-The first proposal brings together session dates, assigned locations, exercises, set targets, effort and rest. The athlete reviews the proposed week before explicitly saving it. An accepted plan retains the profile and policy versions used to create it.
+<p align="center">
+  <a href="screenshots/current/profile-desktop.webp"><img src="screenshots/current/profile-desktop.webp" width="590" alt="Desktop Profile with separate preferences and locked training setup"></a>
+  <a href="screenshots/current/profile-phone.webp"><img src="screenshots/current/profile-phone.webp" width="205" alt="Phone Profile showing the active program's locked setup and display preferences"></a>
+</p>
 
-[![The program review interface presenting a fictional native plan before acceptance](screenshots/program-proposal.jpg)](screenshots/program-proposal.jpg)
-
-Plan then becomes the working view of that accepted week, with each workout available from its scheduled entry.
-
-[![A saved training week with its session cards](screenshots/program-week.jpg)](screenshots/program-week.jpg)
-
-An unavailable plan should lead to a specific issue to resolve, such as incompatible availability or an incomplete training context. Unknown equipment or missing training history cannot be treated as confirmed facts to make a proposal fit.
-
-## Know what to do today
-
-Today puts the next workout and the active week's progress in reach. Workout completion reflects explicitly finished sessions. Saved sets remain a separate measure of recorded work.
-
-[![The Today page with a next-workout card and weekly training summary](screenshots/today.jpg)](screenshots/today.jpg)
-
-## Follow a guided workout
-
-### See the order
-
-The workout overview provides the sequence and the remaining work. Warm-up, athletic work, main work, supporting work, conditioning and cool-down appear as the accepted session requires. The order belongs to the prescribed workout.
-
-[![Workout order for a fictional native program](screenshots/session-overview.jpg)](screenshots/session-overview.jpg)
-
-### Prepare for the session
-
-The warm-up presents movement guidance and a completion control. Optional routine completion stays distinct from measured performance in the main workout. Cool-down uses the same guided routine pattern at the end.
-
-[![Warm-up instructions and routine controls](screenshots/session-warmup.jpg)](screenshots/session-warmup.jpg)
-
-### Work through each set
-
-The active exercise shows the current target and the entry appropriate to that task. Strength work can record reps, load and units. Rest and exercise timers support the session, while set indicators show which records have been saved.
-
-[![Native strength exercise with set targets, reps, load and saving controls](screenshots/session-strength.jpg)](screenshots/session-strength.jpg)
-
-A timed hold can use a completion report when that exercise's recording policy permits it. Reporting completion preserves the prescribed target as context. It does not invent a measured duration or load.
-
-[![A timed plank's set-completion interface](screenshots/session-hold.jpg)](screenshots/session-hold.jpg)
-
-Corrections and Undo retain the earlier entry and its relationship to the replacement. Additional sets have their own records and remain separate from the prescribed work.
-
-### Review and finish
-
-The session review summarizes what was recorded and what remains unrecorded. Finishing is an explicit action. Closing a session cannot fill in missing sets or turn an unchecked task into measured performance.
-
-[![Session review and finish controls](screenshots/session-review.jpg)](screenshots/session-review.jpg)
-
-## Explore progress
-
-### Calendar and workout history
-
-Progress gives the training record a calendar context. Selecting a date or workout connects the schedule to the corresponding session history. Exercise records provide another way to revisit saved performance.
-
-[![Progress calendar with scheduled fictional sessions](screenshots/calendar.jpg)](screenshots/calendar.jpg)
-
-In a separate fictional test account, finished workouts show measured sets and completion reports separately. The Exercise records view provides a way to inspect saved work by movement.
-
-[![Finished fictional workouts with measured-set and completion-report totals](screenshots/workout-history.jpg)](screenshots/workout-history.jpg)
-
-### Body map
-
-The interactive map links body regions to associated exercises and training records. Front and back views, region selection and zoom controls make it possible to explore the plan visually. Planned work and recorded work are presented as distinct views.
-
-[![Selected Quads region with associated planned work](screenshots/body-map.jpg)](screenshots/body-map.jpg)
-
-The associations are an experimental navigation aid. A multi-joint exercise can relate to several regions. The display does not measure recovery, muscle growth or readiness for another session.
-
-## Review the upcoming week
-
-The weekly check-in asks how the athlete feels about the coming week and whether their usual context still applies. The athlete can keep the normal week or make a temporary adjustment.
-
-[![Weekly check-in with response and normal-week choices](screenshots/weekly-check-in.jpg)](screenshots/weekly-check-in.jpg)
-
-Adjustments cover the coming week's season context, sport commitments, possible training days and available locations. These answers provide dated planning context while preserving the original profile and earlier accepted weeks.
-
-[![Weekly adjustments with schedule and available-location controls](screenshots/weekly-adjustments.jpg)](screenshots/weekly-adjustments.jpg)
-
-The next proposal considers recorded work, current circumstances and the applicable policy. Progression is evidence-dependent, with holds and review states where the supported rules require them. A changed dropdown or a completed timer alone cannot establish readiness to increase training.
-
-Training weeks use local dates. Upcoming weeks can be previewed, and activation follows the applicable review and session-closure checks. A late continuation can extend the calendar span while preserving earlier dates and records.
-
-## Use it on a phone
-
-Mobile uses the same underlying plan and record, with a compact main navigation and focused workout controls. Desktop makes room for wider calendars and side-by-side information. Both need deliberate testing for navigation, touch interaction, readable targets and stable saving feedback.
-
-| Today on mobile | A set on mobile |
-| --- | --- |
-| [![Mobile Today page](screenshots/mobile-today.jpg)](screenshots/mobile-today.jpg) | [![Mobile workout set entry](screenshots/mobile-session.jpg)](screenshots/mobile-session.jpg) |
-
-The local prototype continues to receive usability and performance work. These screens show the product's workflow and current interface. They are not evidence of training outcomes in real athletes.
+The preview uses fixed sample workouts and local browser records. The planned OpenAI integration would propose new work through an independently validated workflow. Real authentication, durable cross-device records, and production deployment remain separate work. [Technical direction](DEVELOPMENT.md)

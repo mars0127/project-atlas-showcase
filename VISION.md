@@ -18,7 +18,7 @@ Atlas is intended to support an ongoing relationship between a person and their 
 
 This requires care with small details. Equipment must belong to the right venue. A prescribed load and a recorded load are different facts. Missing work must remain missing. A correction should preserve the original record. These decisions affect whether future recommendations have a trustworthy basis.
 
-Accessibility and affordability are part of the motivation. Atlas uses programmed planning rules and existing development tools, with no runtime language-model requirement for workout generation. The goal is to build a practical system whose recommendations can be examined and improved.
+Accessibility and affordability remain part of the motivation. The original Atlas uses programmed planning rules. The next version explores AI-assisted planning with independent checks so an athlete can see how training fits their goals and circumstances. The goal is a practical system whose recommendations can be examined and improved.
 
 ## Why begin with hockey?
 

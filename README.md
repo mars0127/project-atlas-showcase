@@ -1,89 +1,38 @@
 # Project Atlas
 
-**Personalized physical development, connected from the first profile to the next training week.**
+**An adaptive training workflow that connects the plan you accept, the work you record, and the week you build next.**
 
-Atlas brings an athlete's background, goals, schedule, equipment and recorded training into one workflow. The first pilot focuses on hockey off-ice performance. The longer-term ambition is to make individualized training more accessible across sports, general fitness and adaptive physical activity.
+Atlas began with a practical problem from competitive hockey. Training had to fit the season, an athlete’s experience, available equipment, and the rest of the week. Hockey off-ice development is the first focus. Other sports, general fitness, and more accessible approaches to physical development are longer-term directions.
 
-[Explore the full user journey](USER_JOURNEY.md) · [The story and vision](VISION.md) · [How it is built](DEVELOPMENT.md) · [Screenshot guide](SCREENSHOTS.md)
+[Explore the workflow](USER_JOURNEY.md) · [See every screen](SCREENSHOTS.md) · [Read the founder story](VISION.md) · [How Atlas is built](DEVELOPMENT.md)
 
-[![Atlas homepage introducing off-ice training around an athlete's hockey schedule](screenshots/home.jpg)](USER_JOURNEY.md)
+<p align="center">
+  <a href="screenshots/current/today-desktop.webp"><img src="screenshots/current/today-desktop.webp" width="590" alt="Desktop Today view with the selected lower-body session, body map, and planned primary-muscle sets"></a>
+  <a href="screenshots/current/today-phone.webp"><img src="screenshots/current/today-phone.webp" width="205" alt="Phone Today view with session preview, start action, body map, and bottom navigation"></a>
+</p>
 
-Atlas is a working local prototype under active development. This showcase uses fictional profiles and demonstration states. Training policies are experimental and still require qualified review before real-athlete use.
+*December 2026 frontend preview. The accounts, workouts, and history in this gallery are fictional.*
 
-## Built from an athlete's experience
+## From setup to the next week
 
-I started Atlas after competing in hockey at the AAA and Junior A levels. Training involved more than getting stronger. Speed, power, conditioning, mobility, recovery and the demands of the hockey season all had to fit together.
+1. **Set up training.** Describe your background, venues, equipment, and preferred days. Rank the outcomes you want to prioritize.
+2. **Review a week.** Inspect session details and the roadmap, then save the sample week. Today and Plan show the available sessions.
+3. **Train and record.** Start or resume a workout, log sets, use rest and hold timers, switch between paired exercises, then review what you recorded.
+4. **Review and adjust.** Find a past workout in the calendar, explore training records by muscle and exercise, and check in before preparing next week.
 
-During shoulder rehabilitation, I became more aware of how individual limitations and small improvements shape a larger goal. I wanted that same attention to detail in everyday training, but personalized coaching was expensive and the apps I tried did not reflect enough of my circumstances. Atlas began as an attempt to close that gap. [Read the project story](VISION.md)
+<p align="center">
+  <a href="screenshots/current/week-preview-desktop.webp"><img src="screenshots/current/week-preview-desktop.webp" width="590" alt="Desktop Week 1 preview showing the session list, exercise sections, and save action"></a>
+  <a href="screenshots/current/set-entry-phone.webp"><img src="screenshots/current/set-entry-phone.webp" width="205" alt="Phone workout card with set tabs, reps, weight, and Save set"></a>
+</p>
 
-## One connected training journey
+## Watch Progress in action
 
-```mermaid
-flowchart LR
-    A[Discover Atlas] --> B[Account access]
-    B --> C[Build a profile]
-    C --> D[Choose goals]
-    D --> E[Review a program]
-    E --> F[Train and record]
-    F --> G[Review progress]
-    G --> H[Weekly check-in]
-    H --> E
-```
+Both recordings follow the same fictional history from the calendar through the muscle map, squat trend, and a swipe to the next exercise.
 
-### Start with the person
+[Desktop recording](recordings/progress-desktop.mp4) · [Phone recording](recordings/progress-phone.mp4) · [Progress walkthrough](USER_JOURNEY.md#6-review-progress)
 
-Invited users sign in with their email and password, then establish their training context through three connected sections. **About you** covers training background. **Your usual week** captures availability and sport commitments. **Where you train** records each location's own equipment, access days and usable space.
+## Where Atlas is going
 
-| Account access | Guided profile setup |
-| --- | --- |
-| [![Atlas email and password sign-in](screenshots/sign-in.jpg)](screenshots/sign-in.jpg) | [![The About you step of Atlas profile setup](screenshots/setup-about.jpg)](screenshots/setup-about.jpg) |
+The original Atlas uses programmed training rules. The newer direction uses the OpenAI API for proposing a roadmap and detailed workouts one week at a time. Atlas would continue to validate exercise feasibility, own schedule and save decisions, and keep accepted plans and workout records.
 
-### Turn context into a plan
-
-Program setup offers a main training focus, compatible secondary priorities and a choice of one to four training weeks. The planner checks the supported context and prepares a proposal for the athlete to review before saving. The accepted plan becomes the reference for execution and future review.
-
-| Goals and program length | A saved training week |
-| --- | --- |
-| [![Six training priorities and program length choices](screenshots/program-goals.jpg)](screenshots/program-goals.jpg) | [![The signed-in Plan page with a saved fictional training week](screenshots/program-week.jpg)](screenshots/program-week.jpg) |
-
-### Follow the session, one task at a time
-
-The session interface brings workout order, warm-up guidance, exercise targets, set entry and timers together. Reps and loads, reported completion and unrecorded work retain their own meanings. Athletes can revisit entries, correct mistakes and explicitly finish a session.
-
-[![Atlas workout interface showing an exercise target and set-entry controls](screenshots/session-strength.jpg)](screenshots/session-strength.jpg)
-
-### See the week and the work behind it
-
-**Today** highlights the next workout. **Plan** organizes the accepted week. **Progress** combines a calendar with workout history and exercise records. The interactive **body map** connects muscle regions to planned and recorded work, making training coverage easier to explore.
-
-| Training calendar | Interactive body map |
-| --- | --- |
-| [![The Atlas Progress calendar](screenshots/calendar.jpg)](screenshots/calendar.jpg) | [![A selected muscle region and its associated planned work](screenshots/body-map.jpg)](screenshots/body-map.jpg) |
-
-The map illustrates exercise associations. Its totals describe training records and planned sets. They do not establish muscle growth, fatigue, injury risk or readiness.
-
-### Review before the next week
-
-The weekly check-in lets the athlete report their current response and update the coming week's availability, sport commitments and locations. The next proposal uses the saved context and training evidence, while earlier accepted weeks and correction history remain available.
-
-[![Atlas weekly check-in with response and usual-week controls](screenshots/weekly-check-in.jpg)](screenshots/weekly-check-in.jpg)
-
-The [full walkthrough](USER_JOURNEY.md) covers location setup, program review, warm-ups, timed holds, session closure, mobile use and weekly adjustments.
-
-## Hockey first. A wider purpose.
-
-Hockey provides a concrete starting point for developing the planning, recording and review loop. Atlas separates these shared foundations from sport-specific content and training policies.
-
-The long-term vision includes athletes in other sports, fitness enthusiasts, people with disabilities and people returning to activity after injury. These audiences need their own research, co-design, accessibility work and professionally reviewed policies. Injury-related and rehabilitation offerings would require separate clinical governance. [Explore the roadmap and boundaries](VISION.md#the-long-term-direction)
-
-## Building and learning
-
-I lead the product direction, requirements, training-scenario review and hands-on testing. My background began with high-school Python, and Atlas has become a way to learn how interfaces, software architecture, databases and reliable workflows fit together. AI coding tools, including ChatGPT and Codex, assist with implementation and investigation.
-
-The application uses **Next.js, React, TypeScript, Supabase and PostgreSQL**. Its planning logic is programmed and versioned. AI-assisted development and the application's runtime are separate parts of the project. [Read the development approach](DEVELOPMENT.md)
-
-## Project status
-
-Local workflows include account access, profiling, program preview and acceptance, workout logging, progress views and weekly continuation. Their quality, performance and integration continue to be refined. Qualified programming review, broader usability testing and production release preparation remain ahead.
-
-This repository presents the product and development story. The application source is maintained separately. The images combine the running local application with clearly identified examples rendered from its current components. They represent several fictional states. Image provenance and the earlier gallery are documented in [the screenshot guide](SCREENSHOTS.md).
+The screens here run as a local frontend preview with sample workouts and browser-local records. Live OpenAI generation, real sign-in, server persistence, and cross-device synchronization are planned integration work. [Development and architecture](DEVELOPMENT.md)

@@ -1,60 +1,61 @@
-# Screenshot guide
+# Screenshot and recording guide
 
-[Project overview](README.md) · [Full user journey](USER_JOURNEY.md)
+[Project overview](README.md) · [Full user journey](USER_JOURNEY.md) · [Development](DEVELOPMENT.md)
 
-The refreshed gallery was prepared on November 29, 2026. It combines captures of the running local application with examples rendered from current application components. Every account, profile, workout and performance value shown is fictional. Different images show different demonstration states, rather than one person's continuous training history.
+The current gallery contains **50 screenshots and two short Progress recordings**. Screens were captured on the running local frontend in isolated Edge contexts with fictional accounts and workloads. The phone views use touch emulation. Calendar and exercise-chart examples use seeded fictional history so you can see multiple sessions and meaningful comparisons. Scenes can depict different points in the sample workflow.
 
-## Running application
+Open any frame at full resolution. The set, rest, and hold screens show sample values and logged interactions.
 
-The homepage and sign-in captures use public routes. The signed-in views use an existing isolated fictional account and read-only navigation. The capture did not save training answers, start a workout, record a set or finish a session. Ordinary authentication created a test login session.
+## Setup and planning
 
-| Image | View |
-| --- | --- |
-| [Homepage](screenshots/home.jpg) | Public introduction and product navigation |
-| [Homepage calendar](screenshots/home-calendar.jpg) | Interactive sample calendar and workout history |
-| [Homepage body map](screenshots/home-body-map.jpg) | Public exercise-library exploration |
-| [Sign-in](screenshots/sign-in.jpg) | Invited email and password access |
-| [Today](screenshots/today.jpg) | Next workout and active-week overview |
-| [Saved program](screenshots/program-week.jpg) | Accepted fictional week and session cards |
-| [Workout order](screenshots/workout-order.jpg) | Available session in the running application |
-| [Calendar](screenshots/calendar.jpg) | Signed-in Progress calendar |
-| [Recorded workouts](screenshots/workout-history.jpg) | Finished sessions in a separate fictional test account |
-| [Selected body region](screenshots/body-map.jpg) | Planned work associated with Quads |
-| [Mobile Today](screenshots/mobile-today.jpg) | Phone-width layout of the same application |
+| Screen | Desktop | Phone |
+| --- | --- | --- |
+| Choose a training path and sport where applicable | [Desktop](screenshots/current/training-path-desktop.webp) | [Phone](screenshots/current/training-path-phone.webp) |
+| Set access, equipment and space for a training location | [Desktop](screenshots/current/locations-desktop.webp) | [Phone](screenshots/current/locations-phone.webp) |
+| Rank training priorities and group tied goals | [Desktop](screenshots/current/goal-ranking-desktop.webp) | [Phone](screenshots/current/goal-ranking-phone.webp) |
+| Review the first week and its prescribed workout sections | [Desktop](screenshots/current/week-preview-desktop.webp) | [Phone](screenshots/current/week-preview-phone.webp) |
+| Open the saved sample week and inspect the selected session | [Desktop](screenshots/current/today-desktop.webp) | [Phone](screenshots/current/today-phone.webp) |
+| Browse the active week and use separate Preview and Start actions | [Desktop](screenshots/current/plan-desktop.webp) | [Phone](screenshots/current/plan-phone.webp) |
+| Distinguish completed, active and upcoming weeks in Roadmap | [Desktop](screenshots/current/roadmap-desktop.webp) | [Phone](screenshots/current/roadmap-phone.webp) |
 
-## Component examples
+## Workout and results
 
-These screens use the application's current components, styles and fictional data with inert persistence actions. They let the gallery show setup, review and session states without changing the existing account. They demonstrate interface behavior and do not independently prove database acceptance.
+| Screen | Desktop | Phone |
+| --- | --- | --- |
+| Review the full ordered workout before training | [Desktop](screenshots/current/workout-preview-desktop.webp) | [Phone](screenshots/current/workout-preview-phone.webp) |
+| Resume the workout in progress when trying to start another | [Desktop](screenshots/current/resume-desktop.webp) | [Phone](screenshots/current/resume-phone.webp) |
+| Enter optional readiness feedback at the start | [Desktop](screenshots/current/readiness-desktop.webp) | [Phone](screenshots/current/readiness-phone.webp) |
+| Log repetitions and load for a strength set | [Desktop](screenshots/current/set-entry-desktop.webp) | [Phone](screenshots/current/set-entry-phone.webp) |
+| Expand and pause the prescribed rest timer | [Desktop](screenshots/current/rest-desktop.webp) | [Phone](screenshots/current/rest-phone.webp) |
+| Switch between two paired exercise cards in one round | [Desktop](screenshots/current/superset-desktop.webp) | [Phone](screenshots/current/superset-phone.webp) |
+| Pause a timed hold and return to its set | [Desktop](screenshots/current/timed-hold-desktop.webp) | [Phone](screenshots/current/timed-hold-phone.webp) |
+| Review entries and inspect what remains unrecorded | [Desktop](screenshots/current/workout-review-desktop.webp) | [Phone](screenshots/current/workout-review-phone.webp) |
+| Reopen the result with the corrected fictional set | [Desktop](screenshots/current/workout-results-desktop.webp) | [Phone](screenshots/current/workout-results-phone.webp) |
 
-The workout and proposal examples render an actual accepted fictional plan read from the current local backend. The intake, location, goal and weekly-answer examples use a separate fictional profile. The weekly-answer example illustrates the current form without issuing or saving a successor plan.
+## Progress
 
-| Image | View |
-| --- | --- |
-| [About you](screenshots/setup-about.jpg) | Initial guided intake |
-| [Your usual week](screenshots/profile-week.jpg) | Season, sport commitments and availability |
-| [Where you train](screenshots/profile-locations.jpg) | Location overview |
-| [Gym equipment](screenshots/location-equipment.jpg) | Expanded location, capabilities and access days |
-| [Program goals](screenshots/program-goals.jpg) | Training priority and duration selection |
-| [Proposal review](screenshots/program-proposal.jpg) | Review interface rendering the fictional native plan |
-| [Session overview](screenshots/session-overview.jpg) | Workout order before entering a task |
-| [Warm-up](screenshots/session-warmup.jpg) | Routine guidance and controls |
-| [Strength set](screenshots/session-strength.jpg) | Target, reps, load and saving control |
-| [Timed hold](screenshots/session-hold.jpg) | Plank target and completion reporting |
-| [Session review](screenshots/session-review.jpg) | Summary and explicit finish |
-| [Weekly check-in](screenshots/weekly-check-in.jpg) | Current response and normal-week choice |
-| [Weekly adjustments](screenshots/weekly-adjustments.jpg) | Upcoming schedule and location changes |
-| [Mobile session](screenshots/mobile-session.jpg) | Phone-width set entry |
+| Screen | Desktop | Phone |
+| --- | --- | --- |
+| Find a past workout in the Progress calendar | [Desktop](screenshots/current/progress-calendar-desktop.webp) | [Phone](screenshots/current/progress-calendar-phone.webp) |
+| Compare training records by primary muscle group | [Desktop](screenshots/current/progress-ranking-desktop.webp) | [Phone](screenshots/current/progress-ranking-phone.webp) |
+| Select a muscle on the map and find related exercises | [Desktop](screenshots/current/progress-muscle-desktop.webp) | [Phone](screenshots/current/progress-muscle-phone.webp) |
+| Compare recorded squat sets across fictional workouts | [Desktop](screenshots/current/progress-chart-desktop.webp) | [Phone](screenshots/current/progress-chart-phone.webp) |
+| Swipe to the next movement record | [Desktop](screenshots/current/progress-swipe-desktop.webp) | [Phone](screenshots/current/progress-swipe-phone.webp) |
 
-## Earlier development gallery
+- [Watch the desktop walkthrough](recordings/progress-desktop.mp4) · 19 seconds
+- [Watch the phone walkthrough](recordings/progress-phone.mp4) · 20 seconds
 
-The original October 3–4, 2026 captures remain available as a record of the interface's development. The current tour uses the refreshed gallery above.
+Both recordings show Calendar, the muscle ranking, Quads selection, squat history, and a swipe to the next exercise. A temporary marker indicates the pointer or touch location. The recordings have no spoken narration.
 
-| Earlier image | View |
-| --- | --- |
-| [Athlete setup](screenshots/athlete-setup.jpg) | Earlier intake layout |
-| [Week review](screenshots/week-review.jpg) | Earlier first-week proposal |
-| [Today and map](screenshots/today-body-map.jpg) | Earlier dashboard and body visualization |
-| [Strength session](screenshots/strength-session.jpg) | Earlier logging layout |
-| [Speed and power](screenshots/speed-power.jpg) | Earlier acceleration and jump examples |
+## Check-in and Profile
 
-All images link to their full-size files. Body-map illustrations are exercise-navigation aids and are not measurements of an individual's anatomy, recovery or training response. Asset information is summarized in [Development](DEVELOPMENT.md#visual-assets).
+| Screen | Desktop | Phone |
+| --- | --- | --- |
+| Rate the completed week's workout difficulty | [Desktop](screenshots/current/check-in-desktop.webp) | [Phone](screenshots/current/check-in-phone.webp) |
+| Review temporary preferred days and venue changes | [Desktop](screenshots/current/next-week-setup-desktop.webp) | [Phone](screenshots/current/next-week-setup-phone.webp) |
+| Review the proposed next week before saving | [Desktop](screenshots/current/next-week-preview-desktop.webp) | [Phone](screenshots/current/next-week-preview-phone.webp) |
+| Read the saved training setup and see locked plan inputs | [Desktop](screenshots/current/profile-desktop.webp) | [Phone](screenshots/current/profile-phone.webp) |
+
+## Verification scope
+
+Browser checks covered setup through a subsequent sample program, Plan and Roadmap actions, workout Start and Resume, set entry and correction, timed work and rest, Results, and the next-week flow. Separate checks covered Calendar, Records, chart selection, and swipe. These are local preview checks. Physical-phone testing, production performance, and the planned account and AI services require their own verification.

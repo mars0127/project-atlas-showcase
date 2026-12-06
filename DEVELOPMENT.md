@@ -1,80 +1,45 @@
 # How Atlas is being built
 
-[Project overview](README.md) · [User journey](USER_JOURNEY.md) · [Story and vision](VISION.md)
+[Project overview](README.md) · [User journey](USER_JOURNEY.md) · [Story and vision](VISION.md) · [Media guide](SCREENSHOTS.md)
 
-Atlas is a full-stack local prototype. The public showcase explains its product behavior and development approach. Application source, private test infrastructure and account material are maintained separately.
+Atlas has a working local rules-based application and a newer interactive frontend preview. The preview is where we are testing how people will set their goals, review workouts, log what happened, and prepare their next week. Both development codebases are separate from this public showcase.
 
 ## Technical foundation
 
-| Layer | Purpose |
-| --- | --- |
-| Next.js and React | Public pages, signed-in workflows and interactive training screens |
-| TypeScript | Explicit contracts between profile, planning, execution and history |
-| Supabase Auth | Account identity and authenticated access |
-| PostgreSQL | Profile revisions, accepted plans, workout records and correction relationships |
-| Programmed planning policies | Eligibility, scheduling, exercise selection and evidence-dependent progression |
-| Automated checks and browser review | Scenario coverage, integration checks and direct verification of the user experience |
+- **Next.js, React, and TypeScript** power the interfaces and their data contracts. The current preview runs on fictional responses and sample workouts, with workout state saved within an isolated browser profile.
+- **Supabase Auth and PostgreSQL** support the original local application’s account identity, accepted plan versions, training records, and correction history. The new preview’s sign-in illustrates the flow in the browser.
+- **Atlas domain rules and exercise references** track requirements by venue, equipment, movement, and supported population. Workout displays use explicit targets, set states, and exercise identities.
+- **Automated and browser checks** cover data boundaries and user-visible behavior. Touch emulation is useful for coverage. Physical-device checks are a separate release step.
 
-AI coding tools assist development. The planning runtime uses programmed rules and versioned contracts. This provides a way to trace a recommendation back to the facts and policy that produced it.
+## The AI-assisted planning direction
 
-## How profile facts reach a plan
+We are preparing an integration with the OpenAI API using a server-side API key. Atlas would send a scoped set of confirmed training facts and eligible movements. The model would propose a roadmap and detailed workouts one week at a time. Atlas would independently validate each proposal, check schedule and eligibility, and save the exact version the athlete accepts.
 
 ```mermaid
 flowchart TD
-    A[Saved profile facts and revisions] --> D[Versioned input mapping]
-    B[Goals and dated weekly context] --> D
-    C[Effective workout history] --> D
-    D --> E[Eligibility and scheduling]
-    E --> F[Program proposal]
-    F --> G[Independent validation and source checks]
-    G --> H[Explicit acceptance]
-    H --> I[Versioned plan and guided execution]
-    I --> J[Raw records and linked corrections]
-    J --> C
+    A[Profile, goals and relevant workout history] --> B[Atlas assembles confirmed context and eligible exercises]
+    B --> C[Model proposes a roadmap and exact workouts]
+    C --> D[Atlas validates the proposed week]
+    D --> E[Athlete reviews and accepts]
+    E --> F[Atlas records the accepted week and actual workout events]
+    F --> G[Weekly check-in]
+    G --> B
 ```
 
-The mapping preserves the original answers while deriving the information needed for planning. Unknown equipment cannot become confirmed equipment. Missing history cannot establish consistent training. Location capabilities must be evaluated within the assigned venue.
+The current preview illustrates this process using authored samples. Connecting live generation, signed-in acceptance, and durable cross-device records is future integration work. Hockey is the first validation domain. Other audiences require independently reviewed training content and eligibility policies.
 
-The proposal and accepted record carry their relevant versions. Validation checks consequential plan decisions and source consistency before acceptance. Historical programs keep the interpretation under which their records were created.
+## Why recording details matter
 
-## Recording what actually happened
+A prescription, a measured set, a reported completion, and an unrecorded set represent different facts. Session closure is explicit. Corrections in the original record system preserve the relationship between the earlier entry and its updated meaning. That allows future programming to distinguish what was planned from what the athlete actually did.
 
-Atlas separates prescribed targets, measured entries, reported completion and unrecorded work. Session closure is explicit. Corrections and Undo link to earlier events so that the history can explain both the original entry and its replacement.
+The current sample player illustrates measured and timed entries, paired work, review and correction, and reopening a workout. Progress shows calendar dates and comparable movement history. The body map maps exercises to primary muscles for navigation and review.
 
-This matters when an athlete reports finishing a hold, adds an extra set, corrects a load or leaves part of a session incomplete. Those actions have different meanings for later review. Retry behavior also needs to preserve one intended command when a save response is lost.
+## How we work
 
-## Development practice
+The founder leads product decisions, workout scenario evaluation, and hands-on testing. AI coding tools assist implementation and investigation. Each change starts with a concrete scenario and is checked against both the code and the workflow as experienced in the browser.
 
-The workflow has evolved from short implementation prompts into a more structured process.
+One early test caught the limits of checking a proxy. Scroll position was stable, but the workout card moved because another component changed size. Checking the card itself caught the issue. That experience shaped the emphasis on direct browser verification, scoped experiments, and preserving earlier evidence.
 
-1. Define the user problem and the observable outcome.
-2. Inspect the owning source and the affected workflow.
-3. Translate the intended behavior into a bounded implementation brief.
-4. Implement with AI coding assistance and engineering review.
-5. Run the relevant source, type, scenario, component or database checks.
-6. Verify the actual browser behavior on desktop and mobile.
-7. Preserve the result, its evidence and any remaining failure or limitation.
+## Scope of the showcase
 
-The owner leads product decisions, training-scenario review and hands-on testing. Automated reports inform that review, and their conclusions are checked against what the application actually does.
-
-## Problems that shaped the project
-
-**A program can be valid without being useful.** A schema-valid workout still needs a realistic balance of exercises, dose, frequency, recovery and time for its athlete context. Training-policy decisions require qualified review in addition to software checks.
-
-**The interface is a connected workflow.** A successful save must lead to the right next step. A session must be resumable. A calendar entry and a Today link must refer to the same workout. Mobile controls need their own layout and interaction checks.
-
-**Tests need to measure the intended outcome.** Checking scroll position alone missed a visible workout-card shift. Direct observation exposed the gap and led to more relevant verification of the element's position.
-
-**History is part of the product.** Replacing a program, correcting an entry or renewing a week must preserve the earlier accepted context and training record. Data integrity influences both the architecture and the experience.
-
-## Current verification limits
-
-Local account access, program acceptance, set recording, corrections, session closure and weekly continuation have been exercised through focused checks. Coverage belongs to specific versions, scenarios and test states. A passing isolated suite does not establish complete application readiness, acceptable hosted performance or training effectiveness.
-
-Performance, wider regression coverage, usability and production installation remain active engineering concerns. The project has not established public deployment, external adoption or comprehensive validation of its training policies. The screenshot gallery demonstrates software behavior with fictional inputs and does not represent athlete outcomes.
-
-## Visual assets
-
-The body illustration is a navigation aid. MakeHuman Community graphical assets used by the application are distributed under CC0. The application also includes Three.js-related attribution. Original asset notices remain with the application. This gallery does not reproduce an individual's body scan or medical data.
-
-The [screenshot guide](SCREENSHOTS.md) records how each published image was produced, including the distinction between the running application, component examples and the earlier development gallery.
+These captures document a local frontend preview with fictional training data. They do not establish production readiness or training outcomes. The original application and its records are outside this showcase. The muscle illustrations explain training coverage. See the [screenshot and recording guide](SCREENSHOTS.md) for capture provenance.

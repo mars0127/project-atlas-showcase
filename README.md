@@ -1,38 +1,31 @@
 # Project Atlas
 
-**An adaptive training workflow that connects the plan you accept, the work you record, and the week you build next.**
+[![Atlas on desktop and phone, with a weekly workout and interactive muscle map on Today](showcase/atlas-cover.webp)](USER_JOURNEY.md)
 
-Atlas began with a practical problem from competitive hockey. Training had to fit the season, an athlete’s experience, available equipment, and the rest of the week. Hockey off-ice development is the first focus. Other sports, general fitness, and more accessible approaches to physical development are longer-term directions.
+**Plan off-ice training around the rest of your hockey week.** Atlas connects your goals, schedule, and equipment to the workouts you do and the decisions you make next week.
 
-[Explore the workflow](USER_JOURNEY.md) · [See every screen](SCREENSHOTS.md) · [Read the founder story](VISION.md) · [How Atlas is built](DEVELOPMENT.md)
+[**Explore the walkthrough →**](USER_JOURNEY.md) · [Watch the Progress demo](#progress-in-motion) · [Read the founder story](VISION.md)
 
-<p align="center">
-  <a href="screenshots/current/today-desktop.webp"><img src="screenshots/current/today-desktop.webp" width="590" alt="Desktop Today view with the selected lower-body session, body map, and planned primary-muscle sets"></a>
-  <a href="screenshots/current/today-phone.webp"><img src="screenshots/current/today-phone.webp" width="205" alt="Phone Today view with session preview, start action, body map, and bottom navigation"></a>
-</p>
+*December 2026 frontend preview with fictional workouts and records.*
 
-*December 2026 frontend preview. The accounts, workouts, and history in this gallery are fictional.*
+## A week in Atlas
 
-## From setup to the next week
+[![Three Atlas phone screens showing a weekly plan preview, a set ready to log, and exercise history in Progress](showcase/training-workflow.webp)](USER_JOURNEY.md)
 
-1. **Set up training.** Describe your background, venues, equipment, and preferred days. Rank the outcomes you want to prioritize.
-2. **Review a week.** Inspect session details and the roadmap, then save the sample week. Today and Plan show the available sessions.
-3. **Train and record.** Start or resume a workout, log sets, use rest and hold timers, switch between paired exercises, then review what you recorded.
-4. **Review and adjust.** Find a past workout in the calendar, explore training records by muscle and exercise, and check in before preparing next week.
+- **Plan the week.** Set your priorities and see how the workouts fit your schedule and training locations. [Setup and plan preview](USER_JOURNEY.md#1-set-up-an-athlete-profile)
+- **Log a workout.** Start or resume a workout, log sets, and use timers for rest and holds. [Workout walkthrough](USER_JOURNEY.md#4-start-or-resume-a-workout)
+- **Review and adjust.** Find past sessions in Calendar, explore the muscle map, and check in before planning another week. [Progress and check-in](USER_JOURNEY.md#6-review-progress)
 
-<p align="center">
-  <a href="screenshots/current/week-preview-desktop.webp"><img src="screenshots/current/week-preview-desktop.webp" width="590" alt="Desktop Week 1 preview showing the session list, exercise sections, and save action"></a>
-  <a href="screenshots/current/set-entry-phone.webp"><img src="screenshots/current/set-entry-phone.webp" width="205" alt="Phone workout card with set tabs, reps, weight, and Save set"></a>
-</p>
+## Progress in motion
 
-## Watch Progress in action
+[![Play the desktop Progress recording showing squat history with quads selected on the muscle map](showcase/progress-recording.webp)](recordings/progress-desktop.mp4)
 
-Both recordings follow the same fictional history from the calendar through the muscle map, squat trend, and a swipe to the next exercise.
+See how to find a workout by date, inspect a squat trend, and swipe between exercises. [Desktop demo](recordings/progress-desktop.mp4) · [Phone demo](recordings/progress-phone.mp4) · [Screenshot gallery](SCREENSHOTS.md)
 
-[Desktop recording](recordings/progress-desktop.mp4) · [Phone recording](recordings/progress-phone.mp4) · [Progress walkthrough](USER_JOURNEY.md#6-review-progress)
+## Why hockey first
 
-## Where Atlas is going
+Atlas grew out of the founder’s experience in competitive hockey and shoulder rehabilitation, and the difficulty of finding affordable training that fit both the sport and the individual. The longer-term vision includes other sports, general fitness, and more accessible options for people with disabilities or returning from injury. [Story and vision](VISION.md)
 
-The original Atlas uses programmed training rules. The newer direction uses the OpenAI API for proposing a roadmap and detailed workouts one week at a time. Atlas would continue to validate exercise feasibility, own schedule and save decisions, and keep accepted plans and workout records.
+## How Atlas is evolving
 
-The screens here run as a local frontend preview with sample workouts and browser-local records. Live OpenAI generation, real sign-in, server persistence, and cross-device synchronization are planned integration work. [Development and architecture](DEVELOPMENT.md)
+The original Atlas uses programmed training rules. The next version is designed to use the OpenAI API to draft roadmaps and weekly workouts, with Atlas responsible for validation, scheduling, and records. This preview uses sample workouts and stores them in the browser. [Development and architecture](DEVELOPMENT.md)

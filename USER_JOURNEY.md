@@ -1,90 +1,82 @@
 # The Atlas user journey
 
-[Project overview](README.md) · [Screenshot guide](SCREENSHOTS.md) · [Story and vision](VISION.md) · [Development](DEVELOPMENT.md)
+[Project overview](README.md) · [All screenshots](SCREENSHOTS.md) · [Story and vision](VISION.md) · [Development](DEVELOPMENT.md)
 
-This gallery follows the running December 2026 frontend preview. The desktop and phone examples use fictional profiles and sample data. Individual screenshots can show different sample programs or weeks.
+Follow a fictional athlete from setting up their training to planning the next week. Select any image to open the full-size capture. The December 2026 preview uses sample workouts and browser-local records.
+
+[Setup](#1-set-up-an-athlete-profile) · [First week](#2-set-priorities-and-review-week-1) · [Today and Plan](#3-open-today-plan-and-roadmap) · [Workout](#4-start-or-resume-a-workout) · [Results](#5-review-the-workout-and-see-results) · [Progress](#6-review-progress) · [Check-in](#7-check-in-and-prepare-the-next-week) · [Profile](#8-revisit-profile)
 
 ## 1. Set up an athlete profile
 
-A fictional pilot sign-in opens setup. Choose Athlete and Hockey, or explore the General fitness pathway. Add training background, then confirm access, equipment, and usable space for each venue. The setup keeps the equipment at each place separate.
+The sample sign-in leads to training setup. Choose the Hockey pathway, add training background, and record the days, equipment, and space available at each location.
 
-<p align="center">
-  <a href="screenshots/current/locations-desktop.webp"><img src="screenshots/current/locations-desktop.webp" width="590" alt="Desktop location editor with training days, equipment categories, and venue access"></a>
-  <a href="screenshots/current/training-path-phone.webp"><img src="screenshots/current/training-path-phone.webp" width="205" alt="Phone training-path choice with Athlete selected and Hockey shown"></a>
-</p>
+[![Desktop setup with separate locations, training days, and equipment](screenshots/current/locations-desktop.webp)](screenshots/current/locations-desktop.webp)
+
+[All setup screens](SCREENSHOTS.md#setup-and-planning) · [Phone training-path choice](screenshots/current/training-path-phone.webp) · [Phone location setup](screenshots/current/locations-phone.webp)
 
 ## 2. Set priorities and review Week 1
 
-Choose preferred days and rank the goals that matter. Goals can tie. Select a program length. The week preview lets you open workout sections and read the proposed targets before saving a sample week.
+Choose preferred days, rank goals (ties are allowed), and select a program length. Open workout sections to review the proposed targets before saving the sample week.
 
-<p align="center">
-  <a href="screenshots/current/week-preview-desktop.webp"><img src="screenshots/current/week-preview-desktop.webp" width="590" alt="Desktop first-week proposal with sessions and main-work targets"></a>
-  <a href="screenshots/current/goal-ranking-phone.webp"><img src="screenshots/current/goal-ranking-phone.webp" width="205" alt="Phone goal ranking with two priorities tied at the first rank"></a>
-</p>
+[![Week 1 preview on desktop with sessions and main-work targets](screenshots/current/week-preview-desktop.webp)](screenshots/current/week-preview-desktop.webp)
+
+[Rank goals on phone](screenshots/current/goal-ranking-phone.webp) · [Preview Week 1 on phone](screenshots/current/week-preview-phone.webp)
 
 ## 3. Open Today, Plan, and Roadmap
 
-Today presents the selected session with Start, Resume, or Results where appropriate. The body map shows which groups the planned main work targets. Plan gives each session separate Preview and Start actions. Roadmap shows completed, current, and upcoming weeks in sequence.
+Today shows the selected workout and the muscle groups it targets. Plan gives each session its own Preview and Start actions. Roadmap shows where the current week fits.
 
 <p align="center">
-  <a href="screenshots/current/plan-desktop.webp"><img src="screenshots/current/plan-desktop.webp" width="590" alt="Desktop Plan view with workout sections and separate Preview and Start controls"></a>
-  <a href="screenshots/current/roadmap-phone.webp"><img src="screenshots/current/roadmap-phone.webp" width="205" alt="Phone roadmap with completed, current, and upcoming weeks"></a>
+  <a href="screenshots/current/plan-phone.webp"><img src="screenshots/current/plan-phone.webp" width="215" alt="Phone Plan with this week's workouts and separate Preview and Start controls"></a>
+  <a href="screenshots/current/roadmap-phone.webp"><img src="screenshots/current/roadmap-phone.webp" width="215" alt="Phone Roadmap with completed, current, and upcoming weeks"></a>
 </p>
+
+[Today and its muscle map](screenshots/current/today-desktop.webp) · [Plan on desktop](screenshots/current/plan-desktop.webp)
 
 ## 4. Start or resume a workout
 
-Read the full workout or start with the optional readiness check. You can work through the exercises, leave, and resume. The preview keeps one active workout in its browser state. Opening another session still gives you a path back to the workout you started.
+Preview the full session, answer the optional readiness check, or start training. If you leave partway through, Today offers a way to resume that workout.
 
 <p align="center">
-  <a href="screenshots/current/workout-preview-desktop.webp"><img src="screenshots/current/workout-preview-desktop.webp" width="590" alt="Desktop full workout preview with warm-up, support and main-work sections"></a>
-  <a href="screenshots/current/resume-phone.webp"><img src="screenshots/current/resume-phone.webp" width="205" alt="Phone Today screen with a Resume prompt for an active workout"></a>
+  <a href="screenshots/current/set-entry-phone.webp"><img src="screenshots/current/set-entry-phone.webp" width="215" alt="Phone set entry with tabs, reps, load, and a Save set action"></a>
+  <a href="screenshots/current/superset-phone.webp"><img src="screenshots/current/superset-phone.webp" width="215" alt="Phone superset showing the current movement and a control to switch to its partner"></a>
 </p>
 
-### Sets, timers, and supersets
+Strength cards record reps and weight. A hold uses a timer and a confirmation step. Rest can be paused and resumed. In a superset, switch between the paired movements within the same round.
 
-Strength cards capture reps and weight. Timed exercises have a timer and confirmation step. A prescribed rest timer can be expanded, paused, and resumed. A superset lets you switch between the two exercise cards within one round.
-
-<p align="center">
-  <a href="screenshots/current/rest-desktop.webp"><img src="screenshots/current/rest-desktop.webp" width="590" alt="Desktop expanded paused rest timer within the workout card"></a>
-  <a href="screenshots/current/superset-phone.webp"><img src="screenshots/current/superset-phone.webp" width="205" alt="Phone superset card with a switch to the paired side plank"></a>
-</p>
+[Full workout preview](screenshots/current/workout-preview-desktop.webp) · [Readiness check](screenshots/current/readiness-phone.webp) · [Resume](screenshots/current/resume-phone.webp) · [Rest timer](screenshots/current/rest-desktop.webp) · [Timed hold](screenshots/current/timed-hold-phone.webp)
 
 ## 5. Review the workout and see results
 
-Review what was recorded, make corrections where needed, and explicitly finish. The results retain the recorded work and show incomplete work as such. A set with no entry supplies no measured result.
+Check your entries, make corrections, and finish the workout. The results preserve recorded sets and flag incomplete work.
 
-<p align="center">
-  <a href="screenshots/current/workout-results-desktop.webp"><img src="screenshots/current/workout-results-desktop.webp" width="590" alt="Desktop workout results with incomplete status and recorded squat sets"></a>
-  <a href="screenshots/current/workout-review-phone.webp"><img src="screenshots/current/workout-review-phone.webp" width="205" alt="Phone workout review with recorded progress, edit access, and Finish workout"></a>
-</p>
+[![Workout results showing incomplete status and the squat sets that were recorded](screenshots/current/workout-results-desktop.webp)](screenshots/current/workout-results-desktop.webp)
+
+[Workout review on phone](screenshots/current/workout-review-phone.webp) · [Results on phone](screenshots/current/workout-results-phone.webp)
 
 ## 6. Review Progress
 
-Select a date in Calendar to find a saved workout. In Records, browse primary-muscle rankings or select a region on the body map. Open an exercise to compare historical sets, tap a chart point to inspect a workout, and swipe to the next movement. The recordings use seeded fictional history to show those comparisons.
+Find a saved workout by date in Calendar. In Records, pick a muscle group from the rankings or the body map. Open an exercise, select a point to inspect a past workout, or swipe to the next movement.
 
-<p align="center">
-  <a href="screenshots/current/progress-chart-desktop.webp"><img src="screenshots/current/progress-chart-desktop.webp" width="590" alt="Desktop Progress view with Quads selected and a squat trend chart"></a>
-  <a href="screenshots/current/progress-calendar-phone.webp"><img src="screenshots/current/progress-calendar-phone.webp" width="205" alt="Phone calendar highlighting a date with a saved fictional workout"></a>
-</p>
+[![Progress with quads selected, an interactive body map, and a squat trend chart](screenshots/current/progress-chart-desktop.webp)](screenshots/current/progress-chart-desktop.webp)
 
-[Desktop Progress recording](recordings/progress-desktop.mp4) · [Phone Progress recording](recordings/progress-phone.mp4) · [All Progress screenshots](SCREENSHOTS.md#progress)
+[Desktop recording](recordings/progress-desktop.mp4) · [Phone recording](recordings/progress-phone.mp4) · [All Progress screenshots](SCREENSHOTS.md#progress)
 
 ## 7. Check in and prepare the next week
 
-After the sample sessions close, rate the week's difficulty and review the next week's setup. Keep the usual schedule or make temporary edits to preferred days and venue access. Preview the next week before saving it. The same walkthrough can continue through a subsequent sample program.
+Once the sample sessions are closed, rate the week's difficulty. Keep the usual schedule or temporarily change training days or venue access for the next week. Preview the new workouts before saving.
 
 <p align="center">
-  <a href="screenshots/current/check-in-desktop.webp"><img src="screenshots/current/check-in-desktop.webp" width="590" alt="Desktop weekly check-in showing workout difficulty and next-week preference"></a>
-  <a href="screenshots/current/next-week-setup-phone.webp"><img src="screenshots/current/next-week-setup-phone.webp" width="205" alt="Phone next-week setup with temporary schedule and equipment changes"></a>
+  <a href="screenshots/current/check-in-phone.webp"><img src="screenshots/current/check-in-phone.webp" width="215" alt="Phone check-in with options to rate the week's difficulty"></a>
+  <a href="screenshots/current/next-week-setup-phone.webp"><img src="screenshots/current/next-week-setup-phone.webp" width="215" alt="Phone next-week setup with temporary schedule and equipment changes"></a>
 </p>
+
+[Next-week proposal](screenshots/current/next-week-preview-desktop.webp) · [Next-week proposal on phone](screenshots/current/next-week-preview-phone.webp)
 
 ## 8. Revisit Profile
 
-Profile separates display preferences and training setup. The preview shows the current plan’s inputs with a lock, so you can read what the active program is based on. A weekly setup edit applies to that week.
+Profile separates display preferences from training setup. The lock shows which answers the active plan is based on. Temporary adjustments happen in the weekly check-in.
 
-<p align="center">
-  <a href="screenshots/current/profile-desktop.webp"><img src="screenshots/current/profile-desktop.webp" width="590" alt="Desktop Profile with separate preferences and locked training setup"></a>
-  <a href="screenshots/current/profile-phone.webp"><img src="screenshots/current/profile-phone.webp" width="205" alt="Phone Profile showing the active program's locked setup and display preferences"></a>
-</p>
+[![Profile on desktop with display preferences and the locked training setup for the active plan](screenshots/current/profile-desktop.webp)](screenshots/current/profile-desktop.webp)
 
-The preview uses fixed sample workouts and local browser records. The planned OpenAI integration would propose new work through an independently validated workflow. Real authentication, durable cross-device records, and production deployment remain separate work. [Technical direction](DEVELOPMENT.md)
+[Profile on phone](screenshots/current/profile-phone.webp) · [Project overview](README.md)

@@ -6,7 +6,7 @@ The current gallery contains **50 screenshots, a signup-to-check-in video, and t
 
 Open any frame at full resolution. The set, rest, and hold screens show sample values and logged interactions.
 
-[Watch the workflow from signup to Week 2](USER_JOURNEY.md#watch-the-workflow)
+[![Atlas workflow video cover with the sample Week 1 plan](showcase/workflow-video.webp)](USER_JOURNEY.md#watch-the-workflow)
 
 ## Setup and planning
 

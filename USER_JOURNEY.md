@@ -4,9 +4,9 @@
 
 ## Watch the workflow
 
-[![Play the Atlas workflow video from sample signup through the weekly check-in and saving Week 2](showcase/workflow-video.webp)](recordings/atlas-workflow.mp4)
+https://github.com/user-attachments/assets/1f7a5934-d746-4053-aa47-609fdc33a071
 
-See a fictional hockey athlete go from signup and profile setup to saving a plan, logging a set, reviewing the workout, and preparing Week 2. [Watch the 38-second video](recordings/atlas-workflow.mp4)
+In 38 seconds, a fictional hockey athlete goes from signup and profile setup to saving a plan, logging a set, reviewing the workout, and preparing Week 2. [Download the MP4](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
 The demo uses sample workouts and browser-local records. On-screen captions explain each step. The written walkthrough below links to the full-size screenshots.
 

@@ -2,9 +2,11 @@
 
 [Project overview](README.md) · [Full user journey](USER_JOURNEY.md) · [Development](DEVELOPMENT.md)
 
-The current gallery contains **50 screenshots and two short Progress recordings**. Screens were captured on the running local frontend in isolated Edge contexts with fictional accounts and workloads. The phone views use touch emulation. Calendar and exercise-chart examples use seeded fictional history so you can see multiple sessions and meaningful comparisons. Scenes can depict different points in the sample workflow.
+The current gallery contains **50 screenshots, a signup-to-check-in video, and two short Progress recordings**. Screens were captured on the running local frontend in isolated Edge contexts with fictional accounts and workloads. The phone views use touch emulation. Calendar and exercise-chart examples use seeded fictional history so you can see multiple sessions and meaningful comparisons. Scenes can depict different points in the sample workflow.
 
 Open any frame at full resolution. The set, rest, and hold screens show sample values and logged interactions.
+
+[Watch the workflow from signup to Week 2](USER_JOURNEY.md#watch-the-workflow)
 
 ## Setup and planning
 

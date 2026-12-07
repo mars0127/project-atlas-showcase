@@ -2,7 +2,13 @@
 
 [Project overview](README.md) · [All screenshots](SCREENSHOTS.md) · [Story and vision](VISION.md) · [Development](DEVELOPMENT.md)
 
-Follow a fictional athlete from setting up their training to planning the next week. Select any image to open the full-size capture. The December 2026 preview uses sample workouts and browser-local records.
+## Watch the workflow
+
+[![Play the Atlas workflow video from sample signup through the weekly check-in and saving Week 2](showcase/workflow-video.webp)](recordings/atlas-workflow.mp4)
+
+See a fictional hockey athlete go from signup and profile setup to saving a plan, logging a set, reviewing the workout, and preparing Week 2. [Watch the 38-second video](recordings/atlas-workflow.mp4)
+
+The demo uses sample workouts and browser-local records. On-screen captions explain each step. The written walkthrough below links to the full-size screenshots.
 
 [Setup](#1-set-up-an-athlete-profile) · [First week](#2-set-priorities-and-review-week-1) · [Today and Plan](#3-open-today-plan-and-roadmap) · [Workout](#4-start-or-resume-a-workout) · [Results](#5-review-the-workout-and-see-results) · [Progress](#6-review-progress) · [Check-in](#7-check-in-and-prepare-the-next-week) · [Profile](#8-revisit-profile)
 

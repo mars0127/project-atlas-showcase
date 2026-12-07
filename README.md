@@ -4,7 +4,9 @@
 
 **Plan off-ice training around the rest of your hockey week.** Atlas connects your goals, schedule, and equipment to the workouts you do and the decisions you make next week.
 
-[**Explore the walkthrough →**](USER_JOURNEY.md) · [Watch the Progress demo](#progress-in-motion) · [Read the founder story](VISION.md)
+[**Watch the 38-second workflow demo →**](USER_JOURNEY.md#watch-the-workflow)
+
+[Explore the walkthrough](USER_JOURNEY.md#1-set-up-an-athlete-profile) · [Watch the Progress demo](#progress-in-motion) · [Read the founder story](VISION.md)
 
 *December 2026 frontend preview with fictional workouts and records.*
 

@@ -2,18 +2,18 @@
 
 [Project overview](README.md) · [User journey](USER_JOURNEY.md) · [Story and vision](VISION.md) · [Media guide](SCREENSHOTS.md)
 
-Atlas has a working local rules-based application and a newer interactive frontend preview. The preview is where we are testing how people will set their goals, review workouts, log what happened, and prepare their next week. Both development codebases are separate from this public showcase.
+Atlas started as a local rules-based application. The [hosted pilot](https://atlas-private-pilot-flame.vercel.app/) now connects account sign-in, training plans, workout logging and progress. The [shared demo](README.md#try-the-live-app) lets visitors explore one saved week. The private application code and the public media collection are maintained separately.
 
 ## Technical foundation
 
-- **Next.js, React, and TypeScript** power the interfaces and their data contracts. The current preview runs on fictional responses and sample workouts, with workout state saved within an isolated browser profile.
-- **Supabase Auth and PostgreSQL** support the original local application’s account identity, accepted plan versions, training records, and correction history. The new preview’s sign-in illustrates the flow in the browser.
+- **React and TypeScript** power the workout interface. The pilot serves the app and its server functions on Vercel.
+- **Supabase Auth and PostgreSQL** handle sign-in and account-specific training records. Visitors using the same demo login share those records.
 - **Atlas domain rules and exercise references** track requirements by venue, equipment, movement, and supported population. Workout displays use explicit targets, set states, and exercise identities.
 - **Automated and browser checks** cover data boundaries and user-visible behavior. Touch emulation is useful for coverage. Physical-device checks are a separate release step.
 
-## The AI-assisted planning direction
+## How planning works
 
-We are preparing an integration with the OpenAI API using a server-side API key. Atlas would send a scoped set of confirmed training facts and eligible movements. The model would propose a roadmap and detailed workouts one week at a time. Atlas would independently validate each proposal, check schedule and eligibility, and save the exact version the athlete accepts.
+For accounts with AI access, Atlas checks the account’s planning permissions and reserves a budget before contacting OpenAI. The model receives relevant training facts and eligible movements. Atlas checks the proposed roadmap and weekly workouts before offering a plan for review.
 
 ```mermaid
 flowchart TD
@@ -26,7 +26,7 @@ flowchart TD
     G --> B
 ```
 
-The current preview illustrates this process using authored samples. Connecting live generation, signed-in acceptance, and durable cross-device records is future integration work. Hockey is the first validation domain. Other audiences require independently reviewed training content and eligibility policies.
+The public demo starts with a saved week and stops there. The [recorded walkthrough](USER_JOURNEY.md#watch-the-workflow) shows the longer flow, including check-in, with fictional data. Hockey is the first validation domain. Other audiences require independently reviewed training content and eligibility policies.
 
 ## Why recording details matter
 

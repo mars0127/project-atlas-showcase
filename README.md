@@ -1,14 +1,22 @@
 # Project Atlas
 
-[![Atlas on desktop and phone, with a weekly workout and interactive muscle map on Today](showcase/atlas-cover.webp)](USER_JOURNEY.md)
+[![Atlas on desktop and phone, with a weekly workout and interactive muscle map on Today](showcase/atlas-cover.webp)](https://atlas-private-pilot-flame.vercel.app/#product)
 
 **Plan off-ice training around the rest of your hockey week.** Atlas connects your goals, schedule, and equipment to the workouts you do and the decisions you make next week.
 
-[**Watch the 38-second workflow demo →**](USER_JOURNEY.md#watch-the-workflow)
+[**Open Atlas**](https://atlas-private-pilot-flame.vercel.app/) · [**Try the sample week**](https://atlas-private-pilot-flame.vercel.app/#product) · [**Watch the 38-second walkthrough**](USER_JOURNEY.md#watch-the-workflow)
 
-[Explore the walkthrough](USER_JOURNEY.md#1-set-up-an-athlete-profile) · [Watch the Progress demo](#progress-in-motion) · [Read the founder story](VISION.md)
+## Try the live app
 
-*December 2026 frontend preview with fictional workouts and records.*
+[**Sign in to Showcase 1 →**](https://atlas-private-pilot-flame.vercel.app/sign-in) &nbsp; · &nbsp; [Return to the app](https://atlas-private-pilot-flame.vercel.app/atlas)
+
+Use the username `showcase1` and the passcode provided by the project owner. The [interactive sample](https://atlas-private-pilot-flame.vercel.app/#product) is open to everyone without a login.
+
+> **Shared demo.** Everyone sees the same profile and workouts. Use fictional entries only. Saving a set changes it for everyone, and finishing a workout closes it for everyone.
+
+Start in **Today**, open a session in **Plan**, then explore the calendar and muscle map in **Progress**. This demo ends after Week 1. You can still review results after the final session. AI generation, next-week planning and password changes are disabled.
+
+Prefer to explore without saving anything? [Try a sample workout](https://atlas-private-pilot-flame.vercel.app/#product), [browse the calendar](https://atlas-private-pilot-flame.vercel.app/#training-record) or [explore the body map](https://atlas-private-pilot-flame.vercel.app/#body-map) without signing in.
 
 ## A week in Atlas
 
@@ -30,4 +38,4 @@ Atlas grew out of the founder’s experience in competitive hockey and shoulder 
 
 ## How Atlas is evolving
 
-The original Atlas uses programmed training rules. The next version is designed to use the OpenAI API to draft roadmaps and weekly workouts, with Atlas responsible for validation, scheduling, and records. This preview uses sample workouts and stores them in the browser. [Development and architecture](DEVELOPMENT.md)
+Atlas began with a rule-based planner. In the hosted pilot, eligible accounts can use the OpenAI API to draft a roadmap and weekly workouts. Atlas validates the proposal and saves the accepted plan. The public account uses an existing plan. The video and screenshots show a separate fictional walkthrough. [Development and architecture](DEVELOPMENT.md) · [Founder story](VISION.md)

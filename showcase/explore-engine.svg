@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="46" viewBox="0 0 214 46" role="img" aria-label="Explore the Engine">
+  <rect x="1" y="1" width="212" height="44" rx="12" fill="#092345" stroke="#3679ae"/>
+  <g stroke="#73dfed" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <path d="M17 19l10-5 10 5-10 5zM17 23l10 5 10-5M17 27l10 5 10-5"/>
+  </g>
+  <text x="48" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="white" font-weight="700">Explore the Engine</text>
+</svg>

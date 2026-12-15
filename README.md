@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://atlas-workout-demo.vercel.app/"><img src="showcase/try-demo.svg" width="214" height="46" alt="Try the public sample workout without signing in"></a>
+  <a href="https://atlas-planning-lab.vercel.app/"><img src="showcase/explore-engine.svg" width="214" height="46" alt="Explore the Engine"></a>
 </p>
 
 <p align="center"><a href="https://atlas-private-pilot-flame.vercel.app/"><strong>Visit the Atlas homepage</strong></a> &nbsp; &middot; &nbsp; <a href="USER_JOURNEY.md#watch-the-workflow"><strong>Watch the tour · 1:04</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4">Download in 4K</a> &nbsp; · &nbsp; <a href="SCREENSHOTS.md">See the gallery</a></p>
@@ -15,6 +16,8 @@
 **Athletes** · Set performance goals alongside practices, games and team training. The first sport-specific option is hockey, with goals such as top speed and conditioning.
 
 ## Try Atlas
+
+**[Explore the Engine](https://atlas-planning-lab.vercel.app/)** · Change a gym setup, test a proposed set and compare weekly plans in four interactive experiments using fictional data.
 
 **[Launch the demo](https://atlas-workout-demo.vercel.app/)** · No login required. Start Upper Body Strength, log a set or explore Progress. Your changes stay in this tab and reset on refresh.
 

@@ -1,45 +1,23 @@
-# How Atlas is being built
+# How Atlas works
 
-[Project overview](README.md) · [User journey](USER_JOURNEY.md) · [Story and vision](VISION.md) · [Media guide](SCREENSHOTS.md)
+[Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
-Atlas started as a local rules-based application. The [hosted pilot](https://atlas-private-pilot-flame.vercel.app/) now connects account sign-in, training plans, workout logging and progress. The [shared demo](README.md#try-the-live-app) lets visitors explore one saved week. The private application code and the public media collection are maintained separately.
+**Follow one set through Atlas.** The plan calls for a barbell back squat. You log five reps at 140 lb. Later, you can open the workout by date and see what you lifted. The target and the entry each have a job.
 
-## Technical foundation
+| System | What it does for you |
+| --- | --- |
+| Profile and planning | Brings your priorities, usual schedule and locations together. On eligible accounts, AI helps draft a roadmap and weekly sessions. Atlas checks the proposal before you review it. |
+| Exercise library | Connects a movement to its equipment, space and logging controls. A squat takes reps and weight. A bike interval gets a timer. |
+| Workout player | Keeps your place as you log sets, move between paired exercises or resume a session. You can review entries before finishing. |
+| Training history | Connects completed work to the calendar, muscle map and exercise charts. The map shows training activity, not a measurement of muscle growth. |
+| Weekly check-in | Pairs the training record with your feedback and any temporary schedule changes. You preview the proposed week before starting it. |
 
-- **React and TypeScript** power the workout interface. The pilot serves the app and its server functions on Vercel.
-- **Supabase Auth and PostgreSQL** handle sign-in and account-specific training records. Visitors using the same demo login share those records.
-- **Atlas domain rules and exercise references** track requirements by venue, equipment, movement, and supported population. Workout displays use explicit targets, set states, and exercise identities.
-- **Automated and browser checks** cover data boundaries and user-visible behavior. Touch emulation is useful for coverage. Physical-device checks are a separate release step.
+[![A set saved at 140 pounds, with the next squat set ready to enter](screenshots/current/saved-desktop.webp)](USER_JOURNEY.md#start-a-workout-and-come-back-to-it)
 
-## How planning works
+## Behind the screen
 
-For accounts with AI access, Atlas checks the account’s planning permissions and reserves a budget before contacting OpenAI. The model receives relevant training facts and eligible movements. Atlas checks the proposed roadmap and weekly workouts before offering a plan for review.
+The web app runs on Vercel. Supabase handles sign-in and stores training records. For accounts with planning enabled, Atlas uses the OpenAI API to help draft programs. The shared Showcase 1 login uses an existing plan with AI generation switched off.
 
-```mermaid
-flowchart TD
-    A[Profile, goals and relevant workout history] --> B[Atlas assembles confirmed context and eligible exercises]
-    B --> C[Model proposes a roadmap and exact workouts]
-    C --> D[Atlas validates the proposed week]
-    D --> E[Athlete reviews and accepts]
-    E --> F[Atlas records the accepted week and actual workout events]
-    F --> G[Weekly check-in]
-    G --> B
-```
+This repository contains the public tour and media. The application source, exercise catalogue and planning logic stay private.
 
-The public demo starts with a saved week and stops there. The [recorded walkthrough](USER_JOURNEY.md#watch-the-workflow) shows the longer flow, including check-in, with fictional data. Hockey is the first validation domain. Other audiences require independently reviewed training content and eligibility policies.
-
-## Why recording details matter
-
-A prescription, a measured set, a reported completion, and an unrecorded set represent different facts. Session closure is explicit. Corrections in the original record system preserve the relationship between the earlier entry and its updated meaning. That allows future programming to distinguish what was planned from what the athlete actually did.
-
-The current sample player illustrates measured and timed entries, paired work, review and correction, and reopening a workout. Progress shows calendar dates and comparable movement history. The body map maps exercises to primary muscles for navigation and review.
-
-## How we work
-
-The founder leads product decisions, workout scenario evaluation, and hands-on testing. AI coding tools assist implementation and investigation. Each change starts with a concrete scenario and is checked against both the code and the workflow as experienced in the browser.
-
-One early test caught the limits of checking a proxy. Scroll position was stable, but the workout card moved because another component changed size. Checking the card itself caught the issue. That experience shaped the emphasis on direct browser verification, scoped experiments, and preserving earlier evidence.
-
-## Scope of the showcase
-
-These captures document a local frontend preview with fictional training data. They do not establish production readiness or training outcomes. The original application and its records are outside this showcase. The muscle illustrations explain training coverage. See the [screenshot and recording guide](SCREENSHOTS.md) for capture provenance.
+[Explore the live sample](https://atlas-private-pilot-flame.vercel.app/#workout) · [See the full journey](USER_JOURNEY.md)

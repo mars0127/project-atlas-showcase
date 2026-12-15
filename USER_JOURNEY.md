@@ -1,88 +1,103 @@
-# The Atlas user journey
+# One week with Atlas
 
-[Project overview](README.md) · [All screenshots](SCREENSHOTS.md) · [Story and vision](VISION.md) · [Development](DEVELOPMENT.md)
+[Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
 ## Watch the workflow
 
-https://github.com/user-attachments/assets/1f7a5934-d746-4053-aa47-609fdc33a071
+**[Download the MP4 for playback controls](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)** · [Skip to the illustrated walkthrough](#choose-a-training-path)
 
-In 38 seconds, a fictional hockey athlete goes from signup and profile setup to saving a plan, logging a set, reviewing the workout, and preparing Week 2. [Download the MP4](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
+[![45-second silent tour of sign-in, setup, plan preview, squat logging, a bike timer, results, chest history and the next week. The illustrated walkthrough follows.](showcase/walkthrough.webp)](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
-The demo uses sample workouts and browser-local records. On-screen captions explain each step. The written walkthrough below links to the full-size screenshots.
+*The tour plays once. It combines scenes from fictional accounts at different points in a program. Sign-in and planning responses are simulated in a separate copy of the pilot interface. The [shared demo](README.md#try-atlas) begins with a saved plan and ends at Week 1 results.*
 
-[Setup](#1-set-up-an-athlete-profile) · [First week](#2-set-priorities-and-review-week-1) · [Today and Plan](#3-open-today-plan-and-roadmap) · [Workout](#4-start-or-resume-a-workout) · [Results](#5-review-the-workout-and-see-results) · [Progress](#6-review-progress) · [Check-in](#7-check-in-and-prepare-the-next-week) · [Profile](#8-revisit-profile)
+## Choose a training path
 
-## 1. Set up an athlete profile
-
-The sample sign-in leads to training setup. Choose the Hockey pathway, add training background, and record the days, equipment, and space available at each location.
-
-[![Desktop setup with separate locations, training days, and equipment](screenshots/current/locations-desktop.webp)](screenshots/current/locations-desktop.webp)
-
-[All setup screens](SCREENSHOTS.md#setup-and-planning) · [Phone training-path choice](screenshots/current/training-path-phone.webp) · [Phone location setup](screenshots/current/locations-phone.webp)
-
-## 2. Set priorities and review Week 1
-
-Choose preferred days, rank goals (ties are allowed), and select a program length. Open workout sections to review the proposed targets before saving the sample week.
-
-[![Week 1 preview on desktop with sessions and main-work targets](screenshots/current/week-preview-desktop.webp)](screenshots/current/week-preview-desktop.webp)
-
-[Rank goals on phone](screenshots/current/goal-ranking-phone.webp) · [Preview Week 1 on phone](screenshots/current/week-preview-phone.webp)
-
-## 3. Open Today, Plan, and Roadmap
-
-Today shows the selected workout and the muscle groups it targets. Plan gives each session its own Preview and Start actions. Roadmap shows where the current week fits.
+Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app/#workout) or [sign in with an invitation](https://atlas-private-pilot-flame.vercel.app/sign-in). On first setup, choose how you train. The tour follows someone with access to a gym who wants to get stronger. The second example below follows a hockey player.
 
 <p align="center">
-  <a href="screenshots/current/plan-phone.webp"><img src="screenshots/current/plan-phone.webp" width="215" alt="Phone Plan with this week's workouts and separate Preview and Start controls"></a>
-  <a href="screenshots/current/roadmap-phone.webp"><img src="screenshots/current/roadmap-phone.webp" width="215" alt="Phone Roadmap with completed, current, and upcoming weeks"></a>
+  <a href="screenshots/current/path-phone.webp"><img src="screenshots/current/path-phone.webp" width="31%" alt="General fitness or Athlete"></a>
+  <a href="screenshots/current/background-phone.webp"><img src="screenshots/current/background-phone.webp" width="31%" alt="Training experience and time away"></a>
+  <a href="screenshots/current/gym-phone.webp"><img src="screenshots/current/gym-phone.webp" width="31%" alt="Gym equipment and available space"></a>
 </p>
 
-[Today and its muscle map](screenshots/current/today-desktop.webp) · [Plan on desktop](screenshots/current/plan-desktop.webp)
+**General fitness.** Record your experience, whether you’re coming back from a break, and the equipment you can actually use. Each location has its own days and gear.
 
-## 4. Start or resume a workout
-
-Preview the full session, answer the optional readiness check, or start training. If you leave partway through, Today offers a way to resume that workout.
+**Athlete · Hockey.** Add your season and commitments, then set sport priorities. This example pairs top speed with conditioning and shows a field workout called *Stops and Turns*.
 
 <p align="center">
-  <a href="screenshots/current/set-entry-phone.webp"><img src="screenshots/current/set-entry-phone.webp" width="215" alt="Phone set entry with tabs, reps, load, and a Save set action"></a>
-  <a href="screenshots/current/superset-phone.webp"><img src="screenshots/current/superset-phone.webp" width="215" alt="Phone superset showing the current movement and a control to switch to its partner"></a>
+  <a href="screenshots/current/season-phone.webp"><img src="screenshots/current/season-phone.webp" width="31%" alt="Season and weekly commitments"></a>
+  <a href="screenshots/current/sport-goals-phone.webp"><img src="screenshots/current/sport-goals-phone.webp" width="31%" alt="Prioritize top speed and conditioning"></a>
+  <a href="screenshots/current/hockey-preview-phone.webp"><img src="screenshots/current/hockey-preview-phone.webp" width="31%" alt="Preview a field session"></a>
 </p>
 
-Strength cards record reps and weight. A hold uses a timer and a confirmation step. Rest can be paused and resumed. In a superset, switch between the paired movements within the same round.
+## Preview a week before committing
 
-[Full workout preview](screenshots/current/workout-preview-desktop.webp) · [Readiness check](screenshots/current/readiness-phone.webp) · [Resume](screenshots/current/resume-phone.webp) · [Rest timer](screenshots/current/rest-desktop.webp) · [Timed hold](screenshots/current/timed-hold-phone.webp)
-
-## 5. Review the workout and see results
-
-Check your entries, make corrections, and finish the workout. The results preserve recorded sets and flag incomplete work.
-
-[![Workout results showing incomplete status and the squat sets that were recorded](screenshots/current/workout-results-desktop.webp)](screenshots/current/workout-results-desktop.webp)
-
-[Workout review on phone](screenshots/current/workout-review-phone.webp) · [Results on phone](screenshots/current/workout-results-phone.webp)
-
-## 6. Review Progress
-
-Find a saved workout by date in Calendar. In Records, pick a muscle group from the rankings or the body map. Open an exercise, select a point to inspect a past workout, or swipe to the next movement.
-
-[![Progress with quads selected, an interactive body map, and a squat trend chart](screenshots/current/progress-chart-desktop.webp)](screenshots/current/progress-chart-desktop.webp)
-
-[Desktop recording](recordings/progress-desktop.mp4) · [Phone recording](recordings/progress-phone.mp4) · [All Progress screenshots](SCREENSHOTS.md#progress)
-
-## 7. Check in and prepare the next week
-
-Once the sample sessions are closed, rate the week's difficulty. Keep the usual schedule or temporarily change training days or venue access for the next week. Preview the new workouts before saving.
+Back in the gym example, choose **Monday, Thursday and Saturday** for a two-week program. Put strength first, followed by muscle building and cardio. Review the choices, then open *Squat and Press* to see what the first session involves.
 
 <p align="center">
-  <a href="screenshots/current/check-in-phone.webp"><img src="screenshots/current/check-in-phone.webp" width="215" alt="Phone check-in with options to rate the week's difficulty"></a>
-  <a href="screenshots/current/next-week-setup-phone.webp"><img src="screenshots/current/next-week-setup-phone.webp" width="215" alt="Phone next-week setup with temporary schedule and equipment changes"></a>
+  <a href="screenshots/current/schedule-phone.webp"><img src="screenshots/current/schedule-phone.webp" width="31%" alt="Preferred days and program length"></a>
+  <a href="screenshots/current/goals-phone.webp"><img src="screenshots/current/goals-phone.webp" width="31%" alt="Rank strength, muscle building and cardio"></a>
+  <a href="screenshots/current/preview-phone.webp"><img src="screenshots/current/preview-phone.webp" width="31%" alt="Explore Week 1 before starting"></a>
 </p>
 
-[Next-week proposal](screenshots/current/next-week-preview-desktop.webp) · [Next-week proposal on phone](screenshots/current/next-week-preview-phone.webp)
+Once you start the plan, **Today** shows the next workout and the muscles it targets. **Plan** lists the week’s sessions. **Roadmap** explains how Week 2 builds on Week 1.
 
-## 8. Revisit Profile
+<p align="center">
+  <a href="screenshots/current/today-phone.webp"><img src="screenshots/current/today-phone.webp" width="31%" alt="Next session and muscle targets"></a>
+  <a href="screenshots/current/plan-phone.webp"><img src="screenshots/current/plan-phone.webp" width="31%" alt="Open a session from the weekly list"></a>
+  <a href="screenshots/current/roadmap-phone.webp"><img src="screenshots/current/roadmap-phone.webp" width="31%" alt="See the purpose of each week"></a>
+</p>
 
-Profile separates display preferences from training setup. The lock shows which answers the active plan is based on. Temporary adjustments happen in the weekly check-in.
+## Start a workout and come back to it
 
-[![Profile on desktop with display preferences and the locked training setup for the active plan](screenshots/current/profile-desktop.webp)](screenshots/current/profile-desktop.webp)
+Open *Squat and Press*. You can rate sleep and soreness before the preview. Look through the warm-up, main lifts, cardio and cool-down, then start when you’re ready.
 
-[Profile on phone](screenshots/current/profile-phone.webp) · [Project overview](README.md)
+In the first squat set, enter **5 reps at 140 lb** and save. The first tab shows completion, the next set becomes active and the rest timer is within reach. Leave mid-workout and resume with the earlier sets still visible.
+
+<p align="center">
+  <a href="screenshots/current/set-phone.webp"><img src="screenshots/current/set-phone.webp" width="31%" alt="Enter reps and weight"></a>
+  <a href="screenshots/current/saved-phone.webp"><img src="screenshots/current/saved-phone.webp" width="31%" alt="First set saved and rest timer available"></a>
+  <a href="screenshots/current/resume-open-phone.webp"><img src="screenshots/current/resume-open-phone.webp" width="31%" alt="Resume a partially logged workout"></a>
+</p>
+
+### Two exercises, one superset
+
+The press and row share one place in the workout. Switch from A to B to log the other movement, then return for the next round. When you reach the bike, the exercise timer counts down the interval.
+
+![Paired dumbbell bench press and single-arm row on desktop, with a ten-minute bike timer on phone](showcase/player.webp)
+
+## Finish and review
+
+Check or edit your sets and optionally rate the session. The completed example records **40 minutes, 21 sets and 10 exercises**. Open results to see the work behind those totals.
+
+<p align="center">
+  <a href="screenshots/current/summary-phone.webp"><img src="screenshots/current/summary-phone.webp" width="31%" alt="Check the log and rate workout effort"></a>
+  <a href="screenshots/current/results-phone.webp"><img src="screenshots/current/results-phone.webp" width="31%" alt="Finished session totals"></a>
+  <a href="screenshots/current/details-phone.webp"><img src="screenshots/current/details-phone.webp" width="31%" alt="Exercise results by section"></a>
+</p>
+
+## Find the sets behind the map
+
+There are two ways back to the same work. In **Progress → Calendar**, select December 7 to reopen *Squat and Press*. In **Progress → Records**, pick **Chest** and then **Dumbbell bench press**. The chart shows four sets at 40 lb for six reps in the example.
+
+![Progress on desktop shows the chest and four recorded bench press sets. The phone calendar shows the session on December 7.](showcase/progress.webp)
+
+[See the muscle rankings](screenshots/current/map-desktop.webp) · [Open the chest view](screenshots/current/chest-phone.webp) · [Inspect the chart](screenshots/current/chart-phone.webp)
+
+## Prepare the next week
+
+On a multi-week pilot plan, finish the week’s sessions to open the check-in. Here, the week felt like **7 out of 10** and the user chose **Similar**. Review the coming week’s days and locations, then preview Week 2 before starting it.
+
+<p align="center">
+  <a href="screenshots/current/checkin-phone.webp"><img src="screenshots/current/checkin-phone.webp" width="31%" alt="Rate the week and choose a direction"></a>
+  <a href="screenshots/current/week-setup-phone.webp"><img src="screenshots/current/week-setup-phone.webp" width="31%" alt="Adjust preferred days or locations for one week"></a>
+  <a href="screenshots/current/next-phone.webp"><img src="screenshots/current/next-phone.webp" width="31%" alt="Review Week 2 before starting"></a>
+</p>
+
+**Profile** keeps your usual setup visible, including the answers locked during a plan. Use week setup for temporary changes, such as training at another gym while travelling. [View Profile](screenshots/current/profile-desktop.webp)
+
+The shared Showcase 1 account stops at results. Anyone can [experiment with effort and next-week choices](https://atlas-private-pilot-flame.vercel.app/#check) on the public sample.
+
+---
+
+[All 44 views on phone and desktop →](SCREENSHOTS.md) · [Why Atlas started with hockey](VISION.md)

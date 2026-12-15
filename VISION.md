@@ -1,50 +1,38 @@
-# Why Atlas exists
+# Why I built Atlas
 
-[Project overview](README.md) · [User journey](USER_JOURNEY.md) · [Development approach](DEVELOPMENT.md)
+[Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
-## From competitive hockey to a software problem
+## A training plan has to fit between practices
 
-I played hockey at the AAA and Junior A levels, where physical development involved balancing strength, power, acceleration, endurance, mobility and recovery around practices and games. A training plan had to make sense within the rest of the week.
+When I played AAA and Junior A hockey, getting stronger was only one part of the job. I wanted to get faster, build endurance and still have enough left for the next game. A workout could look great on paper and be a poor fit for the week I actually had.
 
-Shoulder rehabilitation changed how I thought about that process. It made me more attentive to individual weaknesses, small improvements and the way separate pieces of work contribute to a larger goal. I carried that perspective back into training and became more deliberate about what I needed to improve.
+Shoulder rehabilitation changed the way I looked at progress. I started paying attention to individual weaknesses and small improvements that were easy to miss when I only thought about the end goal.
 
-Finding affordable training that reflected those circumstances was difficult. Personal coaching could be expensive, and the fitness apps I tried did not offer the sport-specific personalization I wanted. I wanted a system that could consider experience, equipment, season, schedule and previous performance together.
+I wanted someone to consider all of that together. Individual coaching was expensive, and the fitness apps I tried rarely accounted for my sport, season and equipment in the same plan.
 
-That became the starting question for Atlas. Could software make personalized training more accessible while remaining clear about the information it uses and the limits of its recommendations?
+**Could I make that kind of planning more accessible, especially for someone training on their own?**
 
-## A connected development process
+[![A sample hockey session with field access, warm-up movements and a workout preview](screenshots/current/hockey-preview-desktop.webp)](USER_JOURNEY.md#choose-a-training-path)
 
-Atlas is intended to support an ongoing relationship between a person and their training. A profile establishes context. A program organizes the work. Session records document what happened. A review then gives the next week a better starting point.
+## What I want Atlas to remember
 
-This requires care with small details. Equipment must belong to the right venue. A prescribed load and a recorded load are different facts. Missing work must remain missing. A correction should preserve the original record. These decisions affect whether future recommendations have a trustworthy basis.
+A person can have a usual gym and spend next week somewhere else. They can plan four sets and finish three. They can complete everything and still feel that the week was too difficult.
 
-Accessibility and affordability remain part of the motivation. The original Atlas uses programmed planning rules. The next version explores AI-assisted planning with independent checks so an athlete can see how training fits their goals and circumstances. The goal is a practical system whose recommendations can be examined and improved.
+Those differences matter to me. I want someone to be able to tell Atlas what changed, look back at what they actually did and understand the next plan before they commit to it.
 
-## Why begin with hockey?
+The original version used a rules-based planner. The current pilot brings AI-assisted planning together with a workout log, exercise history and a weekly check-in. It offers a general fitness path alongside the off-ice hockey experience that started the project.
 
-Hockey offers a concrete first domain, informed by my own experience. It has recognizable seasonal demands, sport commitments and off-ice goals against which a training workflow can be examined.
+## Where I want to take it
 
-Starting with one domain also makes the limits easier to state. Rules that make sense for a hockey pilot need evidence before they are applied to another sport or population. The shared platform handles identity, profile facts, scheduling, records and versioning. A domain package supplies the content and policies for a particular context.
+- **More sports.** Work with athletes and coaches to understand the demands of each sport, from competition schedules to the spaces people train in.
+- **Everyday fitness.** Make it easier to keep going through a busy week, a change in equipment or time away from training.
+- **People with disabilities.** Design the experience alongside the people who will use it, from accessible controls to exercise choices that reflect individual capabilities.
+- **People returning after injury.** Explore that work with qualified professionals and separate clinical oversight. The current pilot does not provide rehabilitation or medical clearance.
 
-## The long-term direction
+## Building it while learning
 
-The wider ambition is individualized physical development for people with different goals, bodies, abilities and circumstances.
+I started with high-school Python and little experience building a full application. I use AI coding tools to help implement and investigate ideas. I decide what the product should do, test the experience and challenge the results.
 
-| Future audience | What expansion would involve |
-| --- | --- |
-| Athletes in other sports | Sport-specific goals, season demands, exercise content and workload policies |
-| Fitness enthusiasts | Reviewed pathways for goals such as strength, muscle development, conditioning and everyday activity |
-| People with disabilities | Co-design, accessible interaction and exercise options grounded in individual capabilities and qualified review |
-| People returning to activity after injury | Clear professional ownership, clinical governance where appropriate, privacy review and escalation pathways |
+One test taught me a lesson I still use. It said the page stayed still after saving a set. On the phone, the workout card jumped. We had measured the scroll position, but the content above the card had changed height. The better question was whether the next control stayed where the user expected it.
 
-These are future directions. The current pilot remains focused on hockey off-ice performance. Each expansion would move through research, co-design, specification, expert review, scenario testing and a closed pilot before release. Rehabilitation would require its own clinical framework and professional oversight.
-
-## My role
-
-I began with high-school Python and limited experience building full-stack applications. AI coding tools made it possible to explore the idea while learning, but they also exposed how much judgment a project still needs from its owner.
-
-I define the product direction and requirements, review generated workouts against realistic scenarios, test the interface and challenge results that do not match the intended experience. ChatGPT, Codex and other coding tools assist with implementation, investigation and iteration.
-
-One lesson has been that a passing test is only as useful as the behavior it measures. In one workout-navigation investigation, the scroll position stayed stable while the card itself moved because surrounding content changed. The test had passed while the user-visible problem remained. Experiences like that have made direct observation and precise acceptance criteria central to how I work.
-
-Atlas has strengthened my interest in computer science, engineering, software architecture and product development. It is an ongoing project through which I am learning to design and evaluate complex systems with greater independence.
+[Try the sample week →](https://atlas-private-pilot-flame.vercel.app/#workout) · [How Atlas works](DEVELOPMENT.md)

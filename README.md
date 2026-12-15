@@ -1,41 +1,46 @@
 # Project Atlas
 
-[![Atlas on desktop and phone, with a weekly workout and interactive muscle map on Today](showcase/atlas-cover.webp)](https://atlas-private-pilot-flame.vercel.app/#product)
+[![Project Atlas — Training that fits your week. Today on desktop and a barbell squat set on mobile.](showcase/atlas-cover.webp)](https://atlas-private-pilot-flame.vercel.app/)
 
-**Plan off-ice training around the rest of your hockey week.** Atlas connects your goals, schedule, and equipment to the workouts you do and the decisions you make next week.
+**[Try a sample week ↗](https://atlas-private-pilot-flame.vercel.app/#workout) &nbsp; · &nbsp; [Watch the 45-second tour](USER_JOURNEY.md#watch-the-workflow) &nbsp; · &nbsp; [Sign in to Showcase 1](https://atlas-private-pilot-flame.vercel.app/sign-in)**
 
-[**Open Atlas**](https://atlas-private-pilot-flame.vercel.app/) · [**Try the sample week**](https://atlas-private-pilot-flame.vercel.app/#product) · [**Watch the 38-second walkthrough**](USER_JOURNEY.md#watch-the-workflow)
+Atlas helps you plan a week, train through it and decide what comes next. Start with your gym routine or build off-ice training around hockey. When the week ends, your workout log and your own assessment give you a starting point for the next one.
 
-## Try the live app
+## Try Atlas
 
-[**Sign in to Showcase 1 →**](https://atlas-private-pilot-flame.vercel.app/sign-in) &nbsp; · &nbsp; [Return to the app](https://atlas-private-pilot-flame.vercel.app/atlas)
+**No login needed.** [Log a sample set](https://atlas-private-pilot-flame.vercel.app/#workout), [explore the body map](https://atlas-private-pilot-flame.vercel.app/#history) or [try the weekly check-in](https://atlas-private-pilot-flame.vercel.app/#check). Change the effort rating and see what happens to the example week.
 
-Use the username `showcase1` and the passcode provided by the project owner. The [interactive sample](https://atlas-private-pilot-flame.vercel.app/#product) is open to everyone without a login.
+> **Showcase 1 · Shared pilot account**<br>
+> [Sign in](https://atlas-private-pilot-flame.vercel.app/sign-in) with `showcase1` and the passcode provided by the project owner. [Already signed in? Open Atlas.](https://atlas-private-pilot-flame.vercel.app/atlas)
+>
+> Use fictional entries only. Everyone shares one saved week. Saving a set changes the log for everyone, and finishing a workout closes it for everyone. Results stay available. AI planning, weekly renewal and password changes are disabled.
 
-> **Shared demo.** Everyone sees the same profile and workouts. Use fictional entries only. Saving a set changes it for everyone, and finishing a workout closes it for everyone.
+## From priorities to reps
 
-Start in **Today**, open a session in **Plan**, then explore the calendar and muscle map in **Progress**. This demo ends after Week 1. You can still review results after the final session. AI generation, next-week planning and password changes are disabled.
+[![Three phone views showing ranked goals, the next set after a save, and a weekly effort rating of seven out of ten](showcase/week.webp)](USER_JOURNEY.md)
 
-Prefer to explore without saving anything? [Try a sample workout](https://atlas-private-pilot-flame.vercel.app/#product), [browse the calendar](https://atlas-private-pilot-flame.vercel.app/#training-record) or [explore the body map](https://atlas-private-pilot-flame.vercel.app/#body-map) without signing in.
+**Plan around the places you train.** Choose your days, tell Atlas what you have at each location and rank your goals. Preview the actual exercises, sets and rest periods before starting.
 
-## A week in Atlas
+**Keep your place in a workout.** Log a lift, switch between paired exercises, run a timer or come back to a partially completed session. Check your entries before you finish.
 
-[![Three Atlas phone screens showing a weekly plan preview, a set ready to log, and exercise history in Progress](showcase/training-workflow.webp)](USER_JOURNEY.md)
+**Adjust one week at a time.** On eligible pilot accounts, choose a lighter, similar or harder week. A temporary change of gym or schedule can stay with that week.
 
-- **Plan the week.** Set your priorities and see how the workouts fit your schedule and training locations. [Setup and plan preview](USER_JOURNEY.md#1-set-up-an-athlete-profile)
-- **Log a workout.** Start or resume a workout, log sets, and use timers for rest and holds. [Workout walkthrough](USER_JOURNEY.md#4-start-or-resume-a-workout)
-- **Review and adjust.** Find past sessions in Calendar, explore the muscle map, and check in before planning another week. [Progress and check-in](USER_JOURNEY.md#6-review-progress)
+[Follow the full walkthrough →](USER_JOURNEY.md) &nbsp; · &nbsp; [Download the video · MP4, 3.7 MB](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
-## Progress in motion
+## What did I train?
 
-[![Play the desktop Progress recording showing squat history with quads selected on the muscle map](showcase/progress-recording.webp)](recordings/progress-desktop.mp4)
+[![Progress opens the chest on the muscle map, then shows the dumbbell bench press log by set](showcase/map-tour.webp)](USER_JOURNEY.md#find-the-sets-behind-the-map)
 
-See how to find a workout by date, inspect a squat trend, and swipe between exercises. [Desktop demo](recordings/progress-desktop.mp4) · [Phone demo](recordings/progress-phone.mp4) · [Screenshot gallery](SCREENSHOTS.md)
+Start with a date if you remember the workout. Start with a muscle if you remember the movement. In this example, **Chest → Dumbbell bench press** takes you from a whole-body view to the weight recorded for each set.
 
-## Why hockey first
+[Explore the interactive map ↗](https://atlas-private-pilot-flame.vercel.app/#history) &nbsp; · &nbsp; [Browse phone and desktop screenshots](SCREENSHOTS.md)
 
-Atlas grew out of the founder’s experience in competitive hockey and shoulder rehabilitation, and the difficulty of finding affordable training that fit both the sport and the individual. The longer-term vision includes other sports, general fitness, and more accessible options for people with disabilities or returning from injury. [Story and vision](VISION.md)
+## Why I built Atlas
 
-## How Atlas is evolving
+Playing AAA and Junior A hockey taught me how much a training plan depends on everything else happening that week. Shoulder rehab taught me to pay attention to small changes. I wanted the kind of individual attention I found hard to afford, in a tool I could use every day.
 
-Atlas began with a rule-based planner. In the hosted pilot, eligible accounts can use the OpenAI API to draft a roadmap and weekly workouts. Atlas validates the proposal and saves the accepted plan. The public account uses an existing plan. The video and screenshots show a separate fictional walkthrough. [Development and architecture](DEVELOPMENT.md) · [Founder story](VISION.md)
+[Read the founder story and vision](VISION.md) &nbsp; · &nbsp; [How planning, the exercise library and records fit together](DEVELOPMENT.md)
+
+---
+
+*The walkthrough uses the pilot interface with fictional profiles, training history and simulated planning responses. The shared account opens an existing plan.*

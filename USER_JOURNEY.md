@@ -25,7 +25,7 @@ The preview plays once. Download the film for smooth close-ups and playback cont
 
 ## Choose a training path
 
-Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app/#workout). On first setup, choose how you train. The tour shows two ways to start. Choose **General fitness** to train for your own goals or **Athlete** to plan around a sport.
+Start with the [interactive sample](https://atlas-workout-demo.vercel.app/). On first setup, choose how you train. The tour shows two ways to start. Choose **General fitness** to train for your own goals or **Athlete** to plan around a sport.
 
 <p align="center">
   <a href="screenshots/current/path-phone.webp"><img src="screenshots/current/path-phone.webp" width="31%" alt="General fitness or Athlete"></a>

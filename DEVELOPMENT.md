@@ -22,4 +22,4 @@ The web app runs on Vercel. Supabase handles sign-in and stores training records
 
 This repository contains the public tour and media. The application source, exercise catalogue and planning logic stay private.
 
-[Explore the live sample](https://atlas-private-pilot-flame.vercel.app/#workout) · [See the full journey](USER_JOURNEY.md)
+[Explore the live sample](https://atlas-workout-demo.vercel.app/) · [See the full journey](USER_JOURNEY.md)

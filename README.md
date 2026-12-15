@@ -1,9 +1,9 @@
 # Project Atlas
 
-[![Project Atlas for general fitness and athletic performance. Today on desktop and a barbell squat set on mobile.](showcase/atlas-cover.webp)](https://atlas-private-pilot-flame.vercel.app/)
+[![Project Atlas for general fitness and athletic performance. Today on desktop and a barbell squat set on mobile.](showcase/atlas-cover.webp)](https://atlas-workout-demo.vercel.app/)
 
 <p align="center">
-  <a href="https://atlas-private-pilot-flame.vercel.app/#workout"><img src="showcase/try-demo.svg" width="214" height="46" alt="Try the public sample workout without signing in"></a>
+  <a href="https://atlas-workout-demo.vercel.app/"><img src="showcase/try-demo.svg" width="214" height="46" alt="Try the public sample workout without signing in"></a>
 </p>
 
 <p align="center"><a href="USER_JOURNEY.md#watch-the-workflow"><strong>Watch the tour · 1:04</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4">Download in 4K</a> &nbsp; · &nbsp; <a href="SCREENSHOTS.md">See the gallery</a></p>
@@ -16,7 +16,9 @@
 
 ## Try Atlas
 
-**No login needed.** [Log a sample set](https://atlas-private-pilot-flame.vercel.app/#workout), [explore the body map](https://atlas-private-pilot-flame.vercel.app/#history) or [try the weekly check-in](https://atlas-private-pilot-flame.vercel.app/#check). Change the effort rating and see what happens to the example week.
+**[Launch the demo](https://atlas-workout-demo.vercel.app/)** · No login required. Start Upper Body Strength, log a set or explore Progress. Your changes stay in this tab and reset on refresh.
+
+On the Atlas homepage, [explore the body map](https://atlas-private-pilot-flame.vercel.app/#history) or [try the weekly check-in](https://atlas-private-pilot-flame.vercel.app/#check). Change the effort rating and see what happens to the example week.
 
 ## From the first set to next week
 

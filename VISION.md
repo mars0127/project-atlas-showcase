@@ -41,4 +41,4 @@ I started with high-school Python and little experience building a full applicat
 
 One test taught me a lesson I still use. It said the page stayed still after saving a set. On the phone, the workout card jumped. We had measured the scroll position, but the content above the card had changed height. The better question was whether the next control stayed where the user expected it.
 
-[Try the sample week →](https://atlas-private-pilot-flame.vercel.app/#workout) · [How Atlas works](DEVELOPMENT.md)
+[Try the sample week →](https://atlas-workout-demo.vercel.app/) · [How Atlas works](DEVELOPMENT.md)

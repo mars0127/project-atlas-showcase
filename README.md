@@ -6,7 +6,7 @@
   <a href="https://atlas-workout-demo.vercel.app/"><img src="showcase/try-demo.svg" width="214" height="46" alt="Try the public sample workout without signing in"></a>
 </p>
 
-<p align="center"><a href="USER_JOURNEY.md#watch-the-workflow"><strong>Watch the tour · 1:04</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4">Download in 4K</a> &nbsp; · &nbsp; <a href="SCREENSHOTS.md">See the gallery</a></p>
+<p align="center"><a href="https://atlas-private-pilot-flame.vercel.app/"><strong>Visit the Atlas homepage</strong></a> &nbsp; &middot; &nbsp; <a href="USER_JOURNEY.md#watch-the-workflow"><strong>Watch the tour · 1:04</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4">Download in 4K</a> &nbsp; · &nbsp; <a href="SCREENSHOTS.md">See the gallery</a></p>
 
 **Atlas is a workout planner and training log for general fitness and athletes.** Choose what you want to improve, see how it fits into your week and track each set as you train.
 

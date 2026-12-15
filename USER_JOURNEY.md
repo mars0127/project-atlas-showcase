@@ -4,9 +4,9 @@
 
 ## Watch the workflow
 
-**[Download the MP4 for playback controls](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)** · [Skip to the illustrated walkthrough](#choose-a-training-path)
+**[Download the high-resolution MP4 · 1920 × 1344, 30 fps](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)** · [Skip to the illustrated walkthrough](#choose-a-training-path)
 
-[![45-second silent tour of sign-in, setup, plan preview, squat logging, a bike timer, results, chest history and the next week. The illustrated walkthrough follows.](showcase/walkthrough.webp)](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
+[![50-second silent tour of sign-in, setup, plan preview, squat logging, a bike timer, results, four weeks of back training and the next week. The illustrated walkthrough follows.](showcase/walkthrough.webp)](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
 *The tour plays once. It combines scenes from fictional accounts at different points in a program. Sign-in and planning responses are simulated in a separate copy of the pilot interface. The [shared demo](README.md#try-atlas) begins with a saved plan and ends at Week 1 results.*
 
@@ -78,11 +78,13 @@ Check or edit your sets and optionally rate the session. The completed example r
 
 ## Find the sets behind the map
 
-There are two ways back to the same work. In **Progress → Calendar**, select December 7 to reopen *Squat and Press*. In **Progress → Records**, pick **Chest** and then **Dumbbell bench press**. The chart shows four sets at 40 lb for six reps in the example.
+This example uses a separate four-week training history. In **Progress → Calendar**, open December 7 to see *Squat and Press*. To compare workouts, open **Records → Back → Single-arm dumbbell row** and choose the eight-rep entry.
 
-![Progress on desktop shows the chest and four recorded bench press sets. The phone calendar shows the session on December 7.](showcase/progress.webp)
+The heaviest set at eight reps per side went from **30 lb to 35 lb**, stayed at 35 lb for a second week, then reached **40 lb**. Each dot represents a different workout. The ten-rep version appears separately.
 
-[See the muscle rankings](screenshots/current/map-desktop.webp) · [Open the chest view](screenshots/current/chest-phone.webp) · [Inspect the chart](screenshots/current/chart-phone.webp)
+![Progress on desktop shows Back and the row trend across four Mondays. The phone calendar shows the session on December 7.](showcase/progress.webp)
+
+[See the muscle rankings](screenshots/current/map-desktop.webp) · [Open the Back view](screenshots/current/back-phone.webp) · [Inspect the chart](screenshots/current/chart-phone.webp)
 
 ## Prepare the next week
 

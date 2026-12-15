@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="46" viewBox="0 0 214 46" role="img" aria-label="Try demo, no login">
+  <rect x="1" y="1" width="212" height="44" rx="12" fill="#0066b5" stroke="#3599dc"/>
+  <path fill="white" d="M19 16v14l11-7z"/>
+  <text x="40" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="white" font-weight="700">Try demo</text>
+  <path stroke="#93d8ff" d="M124 14v18"/>
+  <text x="137" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="white">No login</text>
+</svg>

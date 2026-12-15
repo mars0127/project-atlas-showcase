@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
-[![One week with Atlas. Open the 45-second product walkthrough.](showcase/film.webp)](USER_JOURNEY.md#watch-the-workflow)
+[![One week with Atlas. Open the 50-second product walkthrough.](showcase/film.webp)](USER_JOURNEY.md#watch-the-workflow)
 
 [Watch the walkthrough](USER_JOURNEY.md#watch-the-workflow) · [Download the MP4](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
@@ -80,8 +80,8 @@ Choose a view to open its full-resolution screenshot. Each row pairs the same st
 | Exercise results by section | [Phone](screenshots/current/details-phone.webp) | [Desktop](screenshots/current/details-desktop.webp) |
 | Reopen a session by date | [Phone](screenshots/current/calendar-phone.webp) | [Desktop](screenshots/current/calendar-desktop.webp) |
 | Muscles ranked by direct sets logged | [Phone](screenshots/current/map-phone.webp) | [Desktop](screenshots/current/map-desktop.webp) |
-| Explore exercises for the chest | [Phone](screenshots/current/chest-phone.webp) | [Desktop](screenshots/current/chest-desktop.webp) |
-| Dumbbell bench press history by set | [Phone](screenshots/current/chart-phone.webp) | [Desktop](screenshots/current/chart-desktop.webp) |
+| Select Back on the muscle map | [Phone](screenshots/current/back-phone.webp) | [Desktop](screenshots/current/back-desktop.webp) |
+| Single-arm row across four weeks | [Phone](screenshots/current/chart-phone.webp) | [Desktop](screenshots/current/chart-desktop.webp) |
 
 ## Prepare the next week
 

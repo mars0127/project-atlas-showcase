@@ -2,7 +2,11 @@
 
 [![Project Atlas — Training that fits your week. Today on desktop and a barbell squat set on mobile.](showcase/atlas-cover.webp)](https://atlas-private-pilot-flame.vercel.app/)
 
-**[Try a sample week ↗](https://atlas-private-pilot-flame.vercel.app/#workout) &nbsp; · &nbsp; [Watch the 45-second tour](USER_JOURNEY.md#watch-the-workflow) &nbsp; · &nbsp; [Sign in to Showcase 1](https://atlas-private-pilot-flame.vercel.app/sign-in)**
+<p align="center">
+  <a href="https://atlas-private-pilot-flame.vercel.app/#workout"><img src="showcase/try-demo.svg" width="214" height="46" alt="Try the public sample workout without signing in"></a>
+</p>
+
+<p align="center"><a href="USER_JOURNEY.md#watch-the-workflow"><strong>Watch the 50-second tour</strong></a> &nbsp; · &nbsp; <a href="https://atlas-private-pilot-flame.vercel.app/sign-in">Showcase 1 · Invite only</a></p>
 
 Atlas helps you plan a week, train through it and decide what comes next. Start with your gym routine or build off-ice training around hockey. When the week ends, your workout log and your own assessment give you a starting point for the next one.
 
@@ -10,7 +14,7 @@ Atlas helps you plan a week, train through it and decide what comes next. Start 
 
 **No login needed.** [Log a sample set](https://atlas-private-pilot-flame.vercel.app/#workout), [explore the body map](https://atlas-private-pilot-flame.vercel.app/#history) or [try the weekly check-in](https://atlas-private-pilot-flame.vercel.app/#check). Change the effort rating and see what happens to the example week.
 
-> **Showcase 1 · Shared pilot account**<br>
+> **Showcase 1 · For guests with a passcode**<br>
 > [Sign in](https://atlas-private-pilot-flame.vercel.app/sign-in) with `showcase1` and the passcode provided by the project owner. [Already signed in? Open Atlas.](https://atlas-private-pilot-flame.vercel.app/atlas)
 >
 > Use fictional entries only. Everyone shares one saved week. Saving a set changes the log for everyone, and finishing a workout closes it for everyone. Results stay available. AI planning, weekly renewal and password changes are disabled.
@@ -25,13 +29,17 @@ Atlas helps you plan a week, train through it and decide what comes next. Start 
 
 **Adjust one week at a time.** On eligible pilot accounts, choose a lighter, similar or harder week. A temporary change of gym or schedule can stay with that week.
 
-[Follow the full walkthrough →](USER_JOURNEY.md) &nbsp; · &nbsp; [Download the video · MP4, 3.7 MB](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
+[Follow the full walkthrough →](USER_JOURNEY.md) &nbsp; · &nbsp; [Download the video · MP4, 7.4 MB](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
 ## What did I train?
 
-[![Progress opens the chest on the muscle map, then shows the dumbbell bench press log by set](showcase/map-tour.webp)](USER_JOURNEY.md#find-the-sets-behind-the-map)
+[![Select Back to see a four-week single-arm dumbbell row trend, from 30 to 40 lb](showcase/map-tour.webp)](USER_JOURNEY.md#find-the-sets-behind-the-map)
 
-Start with a date if you remember the workout. Start with a muscle if you remember the movement. In this example, **Chest → Dumbbell bench press** takes you from a whole-body view to the weight recorded for each set.
+**Back → Single-arm dumbbell row.** This sample follows the heaviest weight logged for eight reps per side over four Mondays. The middle two weeks hold steady before the next increase. Ten-rep sets have their own chart.
+
+| Nov 16 | Nov 23 | Nov 30 | Dec 7 |
+| :---: | :---: | :---: | :---: |
+| 30 lb | 35 lb | 35 lb | **40 lb** |
 
 [Explore the interactive map ↗](https://atlas-private-pilot-flame.vercel.app/#history) &nbsp; · &nbsp; [Browse phone and desktop screenshots](SCREENSHOTS.md)
 

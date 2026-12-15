@@ -2,6 +2,8 @@
 
 [Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
+The general fitness and athlete paths use the same workout player and history. A gym user can plan around available equipment. An athlete can also enter the demands of a sport.
+
 **Follow one set through Atlas.** The plan calls for a barbell back squat. You log five reps at 140 lb. Later, you can open the workout by date and see what you lifted. The target and the entry each have a job.
 
 | System | What it does for you |

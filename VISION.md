@@ -2,7 +2,13 @@
 
 [Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
-## A training plan has to fit between practices
+## One question for two kinds of training
+
+What should I do with the time I have this week? Someone trying to get stronger might have three evenings and a pair of dumbbells. An athlete might have a full gym and only two free days between practices. I want Atlas to help both people see a plan they can follow, record what happened and decide how to approach the next week.
+
+[![A general fitness example with strength, muscle building and cardio ranked in order](screenshots/current/goals-desktop.webp)](USER_JOURNEY.md#choose-a-training-path)
+
+## Where the idea came from
 
 When I played AAA and Junior A hockey, getting stronger was only one part of the job. I wanted to get faster, build endurance and still have enough left for the next game. A workout could look great on paper and be a poor fit for the week I actually had.
 
@@ -20,7 +26,7 @@ A person can have a usual gym and spend next week somewhere else. They can plan 
 
 Those differences matter to me. I want someone to be able to tell Atlas what changed, look back at what they actually did and understand the next plan before they commit to it.
 
-The original version used a rules-based planner. The current pilot brings AI-assisted planning together with a workout log, exercise history and a weekly check-in. It offers a general fitness path alongside the off-ice hockey experience that started the project.
+The original version used a rules-based planner. The current pilot brings AI-assisted planning together with a workout log, exercise history and a weekly check-in. General fitness and athlete training share those tools. The athlete path adds sport-specific choices, starting with hockey.
 
 ## Where I want to take it
 

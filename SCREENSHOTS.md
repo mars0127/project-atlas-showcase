@@ -2,15 +2,17 @@
 
 [Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
-[![One week with Atlas. Open the 50-second product walkthrough.](showcase/film.webp)](USER_JOURNEY.md#watch-the-workflow)
+[![Inside Atlas. Open the 64-second walkthrough for general fitness and athletes.](showcase/film.webp)](USER_JOURNEY.md#watch-the-workflow)
 
-[Watch the walkthrough](USER_JOURNEY.md#watch-the-workflow) · [Download the MP4](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
+[Watch the walkthrough](USER_JOURNEY.md#watch-the-workflow) · [Download the 4K film](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
+
+[Watch the Back chart in 4K · 9-second MP4](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/back-progress.mp4)
 
 ## Screen index
 
 Choose a view to open its full-resolution screenshot. Each row pairs the same step on a touch-sized phone screen and a desktop.
 
-[Explore without signing in](#explore-without-signing-in) · [Set up a profile](#set-up-a-profile) · [Build a gym program](#build-a-gym-program) · [Follow the hockey path](#follow-the-hockey-path) · [Train and log](#train-and-log) · [Review the work](#review-the-work) · [Prepare the next week](#prepare-the-next-week)
+[Explore without signing in](#explore-without-signing-in) · [Set up a profile](#set-up-a-profile) · [General fitness](#general-fitness) · [Athlete training](#athlete-training) · [Train and log](#train-and-log) · [Review the work](#review-the-work) · [Prepare the next week](#prepare-the-next-week)
 
 ## Explore without signing in
 
@@ -32,7 +34,7 @@ Choose a view to open its full-resolution screenshot. Each row pairs the same st
 | Profile review before planning | [Phone](screenshots/current/review-phone.webp) | [Desktop](screenshots/current/review-desktop.webp) |
 | Saved setup and account preferences | [Phone](screenshots/current/profile-phone.webp) | [Desktop](screenshots/current/profile-desktop.webp) |
 
-## Build a gym program
+## General fitness
 
 | Screen | Phone | Desktop |
 | --- | :---: | :---: |
@@ -44,7 +46,9 @@ Choose a view to open its full-resolution screenshot. Each row pairs the same st
 | Open a session from the weekly list | [Phone](screenshots/current/plan-phone.webp) | [Desktop](screenshots/current/plan-desktop.webp) |
 | See the purpose of each week | [Phone](screenshots/current/roadmap-phone.webp) | [Desktop](screenshots/current/roadmap-desktop.webp) |
 
-## Follow the hockey path
+## Athlete training
+
+The first sport-specific example uses hockey to show how an athlete adds practices and ranks performance goals.
 
 | Screen | Phone | Desktop |
 | --- | :---: | :---: |

@@ -1,18 +1,31 @@
-# One week with Atlas
+# Inside Atlas
 
 [Overview](README.md) · [Walkthrough](USER_JOURNEY.md) · [Gallery](SCREENSHOTS.md) · [Founder story](VISION.md) · [How it works](DEVELOPMENT.md)
 
 ## Watch the workflow
 
-**[Download the high-resolution MP4 · 1920 × 1344, 30 fps](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)** · [Skip to the illustrated walkthrough](#choose-a-training-path)
+**[Download the 4K film · 1:04, 30 fps, 48.7 MB](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)** · [Skip to the illustrated walkthrough](#choose-a-training-path)
 
-[![50-second silent tour of sign-in, setup, plan preview, squat logging, a bike timer, results, four weeks of back training and the next week. The illustrated walkthrough follows.](showcase/walkthrough.webp)](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
+[![Silent walkthrough of sign-in, general fitness and athlete setup, plan preview, squat logging, a bike timer, results, four weeks of back training and the next week. The illustrated walkthrough follows.](showcase/walkthrough.webp)](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/atlas-workflow.mp4)
 
-*The tour plays once. It combines scenes from fictional accounts at different points in a program. Sign-in and planning responses are simulated in a separate copy of the pilot interface. The [shared demo](README.md#try-atlas) begins with a saved plan and ends at Week 1 results.*
+The preview plays once. Download the film for smooth close-ups and playback controls.
+
+| Time | In the film |
+| --- | --- |
+| 0:00 | Sign in and choose General fitness or Athlete |
+| 0:07 | Add a season and practices for a sport |
+| 0:11 | Set up a gym, pick training days and rank goals |
+| 0:20 | Preview the plan and start a workout |
+| 0:29 | Record a squat, switch between paired lifts and start a timer |
+| 0:42 | Review a finished workout |
+| 0:46 | Select Back and compare four weeks of single-arm rows |
+| 0:55 | Rate the week and preview the next one |
+
+*The tour follows fictional accounts at different stages of training. Sign-in and planning responses are simulated in a separate copy of the pilot interface. The [shared demo](README.md#try-atlas) begins with a saved plan and ends at Week 1 results.*
 
 ## Choose a training path
 
-Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app/#workout) or [sign in with an invitation](https://atlas-private-pilot-flame.vercel.app/sign-in). On first setup, choose how you train. The tour follows someone with access to a gym who wants to get stronger. The second example below follows a hockey player.
+Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app/#workout) or [sign in with an invitation](https://atlas-private-pilot-flame.vercel.app/sign-in). On first setup, choose how you train. The tour shows two ways to start. Choose **General fitness** to train for your own goals or **Athlete** to plan around a sport.
 
 <p align="center">
   <a href="screenshots/current/path-phone.webp"><img src="screenshots/current/path-phone.webp" width="31%" alt="General fitness or Athlete"></a>
@@ -20,9 +33,9 @@ Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app
   <a href="screenshots/current/gym-phone.webp"><img src="screenshots/current/gym-phone.webp" width="31%" alt="Gym equipment and available space"></a>
 </p>
 
-**General fitness.** Record your experience, whether you’re coming back from a break, and the equipment you can actually use. Each location has its own days and gear.
+**General fitness.** Choose what matters most to you, from building strength to improving cardio. Record your experience, any time away from training and the equipment you can use. Each location has its own days and gear.
 
-**Athlete · Hockey.** Add your season and commitments, then set sport priorities. This example pairs top speed with conditioning and shows a field workout called *Stops and Turns*.
+**Athlete.** Add your season, practice schedule and other team commitments, then set performance goals. Hockey is the first sport available. In this example, the athlete prioritizes top speed and conditioning and previews a field workout called *Stops and Turns*.
 
 <p align="center">
   <a href="screenshots/current/season-phone.webp"><img src="screenshots/current/season-phone.webp" width="31%" alt="Season and weekly commitments"></a>
@@ -84,7 +97,7 @@ The heaviest set at eight reps per side went from **30 lb to 35 lb**, stayed at 
 
 ![Progress on desktop shows Back and the row trend across four Mondays. The phone calendar shows the session on December 7.](showcase/progress.webp)
 
-[See the muscle rankings](screenshots/current/map-desktop.webp) · [Open the Back view](screenshots/current/back-phone.webp) · [Inspect the chart](screenshots/current/chart-phone.webp)
+[Back in motion · 4K MP4](https://github.com/mars0127/project-atlas-showcase/raw/refs/heads/main/recordings/back-progress.mp4) · [See the muscle rankings](screenshots/current/map-desktop.webp) · [Open the Back view](screenshots/current/back-phone.webp) · [Inspect the chart](screenshots/current/chart-phone.webp)
 
 ## Prepare the next week
 
@@ -102,4 +115,4 @@ The shared Showcase 1 account stops at results. Anyone can [experiment with effo
 
 ---
 
-[All 44 views on phone and desktop →](SCREENSHOTS.md) · [Why Atlas started with hockey](VISION.md)
+[All 44 views on phone and desktop →](SCREENSHOTS.md) · [The founder story and vision](VISION.md)

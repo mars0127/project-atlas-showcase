@@ -18,11 +18,6 @@
 
 **No login needed.** [Log a sample set](https://atlas-private-pilot-flame.vercel.app/#workout), [explore the body map](https://atlas-private-pilot-flame.vercel.app/#history) or [try the weekly check-in](https://atlas-private-pilot-flame.vercel.app/#check). Change the effort rating and see what happens to the example week.
 
-> **Showcase 1 · For guests with a passcode**<br>
-> [Sign in](https://atlas-private-pilot-flame.vercel.app/sign-in) with `showcase1` and the passcode provided by the project owner. [Already signed in? Open Atlas.](https://atlas-private-pilot-flame.vercel.app/atlas)
->
-> Use fictional entries only. Everyone shares one saved week. Saving a set changes the log for everyone, and finishing a workout closes it for everyone. Results stay available. AI planning, weekly renewal and password changes are disabled.
-
 ## From the first set to next week
 
 [![Three phone views showing ranked goals, the next set after a save, and a weekly effort rating of seven out of ten](showcase/week.webp)](USER_JOURNEY.md)
@@ -55,4 +50,4 @@ Playing AAA and Junior A hockey taught me how much a training plan depends on ev
 
 ---
 
-*The walkthrough uses the pilot interface with fictional profiles, training history and simulated planning responses. The shared account opens an existing plan.*
+*The walkthrough uses the pilot interface with fictional profiles, training history and simulated planning responses.*

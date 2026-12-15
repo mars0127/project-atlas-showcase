@@ -18,7 +18,7 @@ The general fitness and athlete paths use the same workout player and history. A
 
 ## Behind the screen
 
-The web app runs on Vercel. Supabase handles sign-in and stores training records. For accounts with planning enabled, Atlas uses the OpenAI API to help draft programs. The shared Showcase 1 login uses an existing plan with AI generation switched off.
+The web app runs on Vercel. Supabase handles sign-in and stores training records. For accounts with planning enabled, Atlas uses the OpenAI API to help draft programs.
 
 This repository contains the public tour and media. The application source, exercise catalogue and planning logic stay private.
 

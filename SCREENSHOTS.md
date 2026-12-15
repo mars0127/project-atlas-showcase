@@ -99,4 +99,4 @@ The first sport-specific example uses hockey to show how an athlete adds practic
 
 ---
 
-**About the captures** · December 2026 pilot interface in Microsoft Edge. The phone layout uses touch emulation. Accounts, workout history and planning responses are fictional. Examples show different sessions and stages of training. The [shared login](README.md#try-atlas) has a single week and no AI generation.
+**About the captures** · December 2026 pilot interface in Microsoft Edge. The phone layout uses touch emulation. Accounts, workout history and planning responses are fictional. Examples show different sessions and stages of training.

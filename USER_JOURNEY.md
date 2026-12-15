@@ -21,11 +21,11 @@ The preview plays once. Download the film for smooth close-ups and playback cont
 | 0:46 | Select Back and compare four weeks of single-arm rows |
 | 0:55 | Rate the week and preview the next one |
 
-*The tour follows fictional accounts at different stages of training. Sign-in and planning responses are simulated in a separate copy of the pilot interface. The [shared demo](README.md#try-atlas) begins with a saved plan and ends at Week 1 results.*
+*The tour follows fictional accounts at different stages of training. Sign-in and planning responses are simulated in a separate copy of the pilot interface.*
 
 ## Choose a training path
 
-Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app/#workout) or [sign in with an invitation](https://atlas-private-pilot-flame.vercel.app/sign-in). On first setup, choose how you train. The tour shows two ways to start. Choose **General fitness** to train for your own goals or **Athlete** to plan around a sport.
+Start with the [interactive sample](https://atlas-private-pilot-flame.vercel.app/#workout). On first setup, choose how you train. The tour shows two ways to start. Choose **General fitness** to train for your own goals or **Athlete** to plan around a sport.
 
 <p align="center">
   <a href="screenshots/current/path-phone.webp"><img src="screenshots/current/path-phone.webp" width="31%" alt="General fitness or Athlete"></a>
@@ -111,7 +111,7 @@ On a multi-week pilot plan, finish the week’s sessions to open the check-in. H
 
 **Profile** keeps your usual setup visible, including the answers locked during a plan. Use week setup for temporary changes, such as training at another gym while travelling. [View Profile](screenshots/current/profile-desktop.webp)
 
-The shared Showcase 1 account stops at results. Anyone can [experiment with effort and next-week choices](https://atlas-private-pilot-flame.vercel.app/#check) on the public sample.
+You can [experiment with effort and next-week choices](https://atlas-private-pilot-flame.vercel.app/#check) on the public sample.
 
 ---
 
